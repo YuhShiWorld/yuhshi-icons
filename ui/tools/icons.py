@@ -1,10 +1,10 @@
-"""Yuhshi UI icon set v1 — source definitions.
+"""YuhShi UI icon set v1 — source definitions.
 
 Grid 24x24, live area 2-22, stroke 1.75, round caps and joins.
 Elements:
   ('s', d)      stroked path (currentColor)
   ('c', cx,cy,r) stroked circle
-  ('dot', cx,cy,r) filled dot (currentColor) — the Yuhshi "head" / i-dot motif
+  ('dot', cx,cy,r) filled dot (currentColor) — the YuhShi "head" / i-dot motif
   ('f', d)      filled shape (currentColor)
   ('t', d)      tint: filled currentColor at 16% opacity (active/selected state only)
   ('ts', d)     faded stroke at 35% opacity (e.g. missing signal bars)
