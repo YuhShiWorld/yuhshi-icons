@@ -187,4 +187,20 @@ ICONS = {
         ('s', 'M4.5 7h15M9.5 7V4.5h5V7'),
         ('s', 'M6.5 7l.9 12.25A1.5 1.5 0 0 0 8.9 20.5h6.2a1.5 1.5 0 0 0 1.5-1.25L17.5 7')]},
     'filter': {'group': 'ui', 'els': [('s', 'M4 5.5h16l-6 7.5v5.5l-4 2v-7.5z')]},
+    # ---------- Playback (Premium Fusion player, 2026-12-03; never mirrored: media controls keep their direction) ----------
+    'play': {'group': 'playback', 'els': [('s', 'M7.5 5.5v13l10.5-6.5z')]},
+    'pause': {'group': 'playback', 'els': [('s', 'M8.5 5.5v13M15.5 5.5v13')]},
+    'sound': {'group': 'playback', 'els': [
+        ('s', 'M4 9.5h3.5L12 5.5v13l-4.5-4H4z'), ('s', 'M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11')]},
+    'sound-off': {'group': 'playback', 'els': [
+        ('s', 'M4 9.5h3.5L12 5.5v13l-4.5-4H4z'), ('s', 'M16 9.5l5 5M21 9.5l-5 5')]},
+    'speed': {'group': 'playback', 'els': [
+        ('s', 'M4.5 17.5a8 8 0 1 1 15 0'), ('s', 'M12 14l4-4.5'), ('dot', 12, 14, 1.6)]},
+    'picture-in-picture': {'group': 'playback', 'els': [
+        ('s', 'M5 5.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z'),
+        ('s', 'M13 11.5h5v4h-5z')]},
+    'skip-back': {'group': 'playback', 'els': [
+        ('s', 'M6.2 8A7 7 0 1 1 5 12'), ('s', 'M5.5 4.5V8.5h4')]},
+    'skip-forward': {'group': 'playback', 'els': [
+        ('s', 'M17.8 8A7 7 0 1 0 19 12'), ('s', 'M18.5 4.5V8.5h-4')]},
 }
