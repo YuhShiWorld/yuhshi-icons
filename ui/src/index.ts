@@ -7,6 +7,9 @@ export type IconName =
   | 'yuhshi'
   | 'phrasebook'
   | 'profile'
+  | 'home'
+  | 'end-set'
+  | 'live'
   | 'passport'
   | 'stamp'
   | 'exchange'
@@ -110,6 +113,24 @@ export const icons: Record<IconName, IconEntry> = {
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Profile\"><title>Profile</title><circle cx=\"12\" cy=\"8.5\" r=\"3.75\"/><path d=\"M4.75 20.5c.8-3.8 3.6-6 7.25-6s6.45 2.2 7.25 6\"/></svg>",
     "mirrorInRtl": false,
     "active": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Profile (selected)\"><title>Profile (selected)</title><path d=\"M12 4.75a3.75 3.75 0 1 1 0 7.5a3.75 3.75 0 1 1 0-7.5z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M4.75 20.5c.8-3.8 3.6-6 7.25-6s6.45 2.2 7.25 6z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><circle cx=\"12\" cy=\"8.5\" r=\"3.75\"/><path d=\"M4.75 20.5c.8-3.8 3.6-6 7.25-6s6.45 2.2 7.25 6\"/></svg>"
+  },
+  "home": {
+    "group": "tabs",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Home\"><title>Home</title><path d=\"M4.75 10.25L12 4.25l7.25 6v8.5a1.5 1.5 0 0 1-1.5 1.5H14.5v-5.5h-5v5.5H6.25a1.5 1.5 0 0 1-1.5-1.5z\"/></svg>",
+    "mirrorInRtl": false,
+    "active": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Home (selected)\"><title>Home (selected)</title><path d=\"M4.75 10.25L12 4.25l7.25 6v8.5a1.5 1.5 0 0 1-1.5 1.5H14.5v-5.5h-5v5.5H6.25a1.5 1.5 0 0 1-1.5-1.5z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M4.75 10.25L12 4.25l7.25 6v8.5a1.5 1.5 0 0 1-1.5 1.5H14.5v-5.5h-5v5.5H6.25a1.5 1.5 0 0 1-1.5-1.5z\"/></svg>"
+  },
+  "end-set": {
+    "group": "tabs",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"End set\"><title>End set</title><path d=\"M12 3.75a8.25 8.25 0 1 1 0 16.5a8.25 8.25 0 1 1 0-16.5z\"/><path d=\"M9.25 9.25h5.5v5.5h-5.5z\"/></svg>",
+    "mirrorInRtl": false,
+    "active": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"End set (selected)\"><title>End set (selected)</title><path d=\"M9.25 9.25h5.5v5.5h-5.5z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M12 3.75a8.25 8.25 0 1 1 0 16.5a8.25 8.25 0 1 1 0-16.5z\"/><path d=\"M9.25 9.25h5.5v5.5h-5.5z\"/></svg>"
+  },
+  "live": {
+    "group": "tabs",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Live\"><title>Live</title><circle cx=\"12\" cy=\"12\" r=\"2.25\"/><path d=\"M7.4 7.4a6.5 6.5 0 0 0 0 9.2\"/><path d=\"M16.6 7.4a6.5 6.5 0 0 1 0 9.2\"/><path d=\"M4.6 4.6a10.5 10.5 0 0 0 0 14.8\"/><path d=\"M19.4 4.6a10.5 10.5 0 0 1 0 14.8\"/></svg>",
+    "mirrorInRtl": false,
+    "active": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Live (selected)\"><title>Live (selected)</title><path d=\"M12 9.75a2.25 2.25 0 1 1 0 4.5a2.25 2.25 0 1 1 0-4.5z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.25\"/><path d=\"M7.4 7.4a6.5 6.5 0 0 0 0 9.2\"/><path d=\"M16.6 7.4a6.5 6.5 0 0 1 0 9.2\"/><path d=\"M4.6 4.6a10.5 10.5 0 0 0 0 14.8\"/><path d=\"M19.4 4.6a10.5 10.5 0 0 1 0 14.8\"/></svg>"
   },
   "passport": {
     "group": "social",
