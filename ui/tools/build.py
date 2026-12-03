@@ -17,6 +17,9 @@ def el(e):
         return f'<circle cx="{e[1]}" cy="{e[2]}" r="{e[3]}" fill="currentColor" stroke="none"/>'
     if k == 'f':
         return f'<path d="{e[1]}" fill="currentColor" stroke="none"/>'
+    if k == 'fe':
+        # Solid with cut-outs (even-odd): a filled shape whose inner marks show the picture behind.
+        return f'<path d="{e[1]}" fill="currentColor" fill-rule="evenodd" stroke="none"/>'
     if k == 't':
         return f'<path d="{e[1]}" fill="currentColor" fill-opacity="0.16" stroke="none"/>'
     if k == 'ts':

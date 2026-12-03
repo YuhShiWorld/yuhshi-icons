@@ -9,6 +9,11 @@ export type IconName =
   | 'profile'
   | 'home'
   | 'end-set'
+  | 'rail-react'
+  | 'rail-comments'
+  | 'rail-share'
+  | 'rail-save'
+  | 'rail-more'
   | 'live'
   | 'passport'
   | 'stamp'
@@ -125,6 +130,31 @@ export const icons: Record<IconName, IconEntry> = {
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"End set\"><title>End set</title><path d=\"M12 3.75a8.25 8.25 0 1 1 0 16.5a8.25 8.25 0 1 1 0-16.5z\"/><path d=\"M9.25 9.25h5.5v5.5h-5.5z\"/></svg>",
     "mirrorInRtl": false,
     "active": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"End set (selected)\"><title>End set (selected)</title><path d=\"M9.25 9.25h5.5v5.5h-5.5z\" fill=\"currentColor\" fill-opacity=\"0.16\" stroke=\"none\"/><path d=\"M12 3.75a8.25 8.25 0 1 1 0 16.5a8.25 8.25 0 1 1 0-16.5z\"/><path d=\"M9.25 9.25h5.5v5.5h-5.5z\"/></svg>"
+  },
+  "rail-react": {
+    "group": "rail",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail react\"><title>Rail react</title><path d=\"M12 2.75a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0-5.5z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M10.6 8.25h2.8v3.75h-2.8z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M6.5 12h11a1.5 1.5 0 0 1 1.5 1.5v3.75H5V13.5A1.5 1.5 0 0 1 6.5 12z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M5 20.5h14\"/></svg>",
+    "mirrorInRtl": false
+  },
+  "rail-comments": {
+    "group": "rail",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail comments\"><title>Rail comments</title><path d=\"M6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5h-6L6.75 20.75V17h-.25A2.5 2.5 0 0 1 4 14.5v-8A2.5 2.5 0 0 1 6.5 4zM8.25 9.25a1.25 1.25 0 1 0 0 2.5a1.25 1.25 0 1 0 0-2.5zM12 9.25a1.25 1.25 0 1 0 0 2.5a1.25 1.25 0 1 0 0-2.5zM15.75 9.25a1.25 1.25 0 1 0 0 2.5a1.25 1.25 0 1 0 0-2.5z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke=\"none\"/></svg>",
+    "mirrorInRtl": false
+  },
+  "rail-share": {
+    "group": "rail",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail share\"><title>Rail share</title><path d=\"M13.25 4.25l7.5 7.25-7.5 7.25v-4.5c-4.5 0-7.6 1.45-10 4.75.75-5.4 3.95-9.3 10-9.95z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+    "mirrorInRtl": true
+  },
+  "rail-save": {
+    "group": "rail",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail save\"><title>Rail save</title><path d=\"M10.25 3.25h3.5v7h3.5L12 15.75 6.75 10.25h3.5z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M4.5 15v3.25a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V15\"/></svg>",
+    "mirrorInRtl": false
+  },
+  "rail-more": {
+    "group": "rail",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail more\"><title>Rail more</title><circle cx=\"5\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"19\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+    "mirrorInRtl": false
   },
   "live": {
     "group": "tabs",
