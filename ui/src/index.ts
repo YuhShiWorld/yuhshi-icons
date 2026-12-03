@@ -138,22 +138,22 @@ export const icons: Record<IconName, IconEntry> = {
   },
   "rail-comments": {
     "group": "rail",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail comments\"><title>Rail comments</title><path d=\"M6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5h-6L6.75 20.75V17h-.25A2.5 2.5 0 0 1 4 14.5v-8A2.5 2.5 0 0 1 6.5 4zM8.25 9.25a1.25 1.25 0 1 0 0 2.5a1.25 1.25 0 1 0 0-2.5zM12 9.25a1.25 1.25 0 1 0 0 2.5a1.25 1.25 0 1 0 0-2.5zM15.75 9.25a1.25 1.25 0 1 0 0 2.5a1.25 1.25 0 1 0 0-2.5z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke=\"none\"/></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail comments\"><title>Rail comments</title><path d=\"M15.5 3.5h4A1.5 1.5 0 0 1 21 5v5a1.5 1.5 0 0 1-1.5 1.5\"/><path d=\"M5 6.5h10A2 2 0 0 1 17 8.5v7a2 2 0 0 1-2 2H10.5L6.5 21v-3.5H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zM7 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2zM10 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2zM13 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke=\"none\"/></svg>",
     "mirrorInRtl": false
   },
   "rail-share": {
     "group": "rail",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail share\"><title>Rail share</title><path d=\"M13.25 4.25l7.5 7.25-7.5 7.25v-4.5c-4.5 0-7.6 1.45-10 4.75.75-5.4 3.95-9.3 10-9.95z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail share\"><title>Rail share</title><path d=\"M11 4.5H6.5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V13\"/><path d=\"M14.25 2.75h7v7l-2.6-2.6-5.2 5.2a1.25 1.25 0 0 1-1.8-1.8l5.2-5.2z\" fill=\"currentColor\" stroke=\"none\"/></svg>",
     "mirrorInRtl": true
   },
   "rail-save": {
     "group": "rail",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail save\"><title>Rail save</title><path d=\"M10.25 3.25h3.5v7h3.5L12 15.75 6.75 10.25h3.5z\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M4.5 15v3.25a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V15\"/></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail save\"><title>Rail save</title><path d=\"M8 2.5h8A2.25 2.25 0 0 1 18.25 4.75v14.5A2.25 2.25 0 0 1 16 21.5H8a2.25 2.25 0 0 1-2.25-2.25V4.75A2.25 2.25 0 0 1 8 2.5zM11.1 6.5v5.4H9.2L12 15.2l2.8-3.3h-1.9V6.5zM10.5 18h3a.6.6 0 0 1 0 1.2h-3a.6.6 0 0 1 0-1.2z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke=\"none\"/></svg>",
     "mirrorInRtl": false
   },
   "rail-more": {
     "group": "rail",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail more\"><title>Rail more</title><circle cx=\"5\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"19\" cy=\"12\" r=\"2.1\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail more\"><title>Rail more</title><circle cx=\"4.75\" cy=\"12\" r=\"1.85\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"2.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"19.25\" cy=\"12\" r=\"1.85\" fill=\"currentColor\" stroke=\"none\"/></svg>",
     "mirrorInRtl": false
   },
   "live": {
