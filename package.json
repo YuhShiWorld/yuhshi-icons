@@ -6,7 +6,7 @@
   "scripts": {
     "check:assets": "python3 scripts/check_assets.py",
     "typecheck": "tsc -p tsconfig.json",
-    "test": "tsx src/brand.test.ts && tsx scripts/ui-icons.test.ts",
+    "test": "tsx src/brand.test.ts && tsx scripts/ui-icons.test.ts && tsx scripts/flags.test.ts",
     "check": "npm run check:assets && npm run typecheck && npm test"
   },
   "devDependencies": {
