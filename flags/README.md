@@ -6,7 +6,7 @@ The flags of the 195 countries (193 UN members and 2 observers), square, shown r
 - **Built files (generated, never edited by hand):** `svg/<code>.svg`, one module per flag in `src/<code>.ts`, and `src/index.ts` with `flagCodes`, `isFlagCode()` and `loadFlag()`. Run `python3 flags/tools/build.py` from the repo root, then `python3 flags/tools/preview.py flags/preview.png`.
 - **Decorative:** each flag is `aria-hidden`; the country's name is always written beside it.
 - **Safe side by side:** every id inside a flag starts with `yf-<code>-`, so several flags on one page never clash.
-- **Light:** each flag is its own module, loaded only when a screen shows it (1.2 MB in all, 15 KB for a typical flag), so Lite web stays under its first-load budget.
+- **Light:** each flag is its own module, loaded only when a screen shows it (1.2 MB in all, about 6 KB a flag on average), so Lite web stays under its first-load budget.
 - **Equal value:** all 195 flags are drawn the same size and shape; no country is featured over another.
 
 Synced into yuhshi-platform's `@yuhshi/icons` with `scripts/sync-icons.sh`.
