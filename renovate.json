@@ -1,0 +1,33 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "YuhShi keeps every library, tool and source at its newest version (owner, 2026-12-08). Every update is a pull request that must pass `npm run check`; small and medium tool updates merge themselves once green, big ones and new flag sources wait for review.",
+  "extends": ["config:recommended", ":dependencyDashboard", ":maintainLockFilesWeekly"],
+  "timezone": "Africa/Douala",
+  "schedule": ["* 0-6 * * *"],
+  "labels": ["dependencies"],
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": { "schedule": ["at any time"], "automerge": true, "labels": ["security"] },
+  "lockFileMaintenance": { "enabled": true, "automerge": true },
+  "packageRules": [
+    { "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"], "automerge": true, "automergeType": "pr" },
+    { "matchUpdateTypes": ["major"], "automerge": false, "labels": ["dependencies", "major: needs review"] },
+    { "matchManagers": ["github-actions"], "groupName": "GitHub Actions" },
+    {
+      "description": "A new flag-icons changes what people see: run flags/tools/refresh.sh in the pull request, look at the preview by eye, then merge.",
+      "matchDepNames": ["flag-icons"],
+      "automerge": false,
+      "labels": ["dependencies", "flags: refresh and look"],
+      "prBodyNotes": ["Run `bash flags/tools/refresh.sh` on this branch, look at `flags/preview.png` at 16, 20, 24 and 32 px, light and dark, then `npm run check` and push."]
+    }
+  ],
+  "customManagers": [
+    {
+      "description": "The flag-icons version the flags are made from.",
+      "customType": "regex",
+      "managerFilePatterns": ["/^flags/source/VERSION$/"],
+      "matchStrings": ["^(?<currentValue>\\d+\\.\\d+\\.\\d+)\\s*$"],
+      "depNameTemplate": "flag-icons",
+      "datasourceTemplate": "npm"
+    }
+  ]
+}
