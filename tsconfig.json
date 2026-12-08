@@ -8,5 +8,5 @@
     "skipLibCheck": true,
     "types": ["node"]
   },
-  "include": ["src/**/*.ts", "ui/src/**/*.ts", "scripts/**/*.ts"]
+  "include": ["src/**/*.ts", "ui/src/**/*.ts", "flags/src/**/*.ts", "scripts/**/*.ts"]
 }
