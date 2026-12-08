@@ -52,6 +52,13 @@ ICONS = {
                'M7 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z'
                'M10 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z'
                'M13 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z')]},
+    'rail-gift': {'group': 'rail', 'els': [
+        # YuhGifts: a solid gift with the ribbon cut through it and a bow of two wings, like the Wingspark gift.
+        ('s', 'M12 7C10.6 4.2 7.2 3.6 7.2 5.6c0 1.2 2.1 1.4 4.8 1.4z'), ('s', 'M12 7c1.4-2.8 4.8-3.4 4.8-1.4 0 1.2-2.1 1.4-4.8 1.4z'),
+        ('fe', 'M4.75 7.5h14.5a1 1 0 0 1 1 1V11a.75.75 0 0 1-.75.75H4.5A.75.75 0 0 1 3.75 11V8.5a1 1 0 0 1 1-1z'
+               'M11.1 7.5h1.8v4.25h-1.1z'),
+        ('fe', 'M5 12.75h14v6.5a1.75 1.75 0 0 1-1.75 1.75H6.75A1.75 1.75 0 0 1 5 19.25z'
+               'M11.1 12.75h1.8V21h-1.8z')]},
     'rail-share': {'group': 'rail', 'els': [
         # Share out: the video's frame with a solid arrow leaving it for another platform.
         ('s', 'M11 4.5H6.5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V13'),
