@@ -272,5 +272,9 @@ ICONS = {
         ('c', 12, 12, 4), ('s', 'M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4')]},
     'filters': {'group': 'editor', 'els': [('c', 12, 8.5, 5), ('c', 8.5, 14.5, 5), ('c', 15.5, 14.5, 5)]},
     'split': {'group': 'editor', 'els': [('s', 'M12 3v18'), ('s', 'M8.5 8.5L5 12l3.5 3.5M15.5 8.5L19 12l-3.5 3.5')]},
+    # Replies in comment threads (owner, 2026-12-09): reply arrow (mirrored right to left), fold and unfold.
+    'reply': {'group': 'social', 'rtl': True, 'els': [('s', 'M10 5L4 11l6 6'), ('s', 'M4 11h9a7 7 0 0 1 7 7v1')]},
+    'expand': {'group': 'social', 'els': [('s', 'M6 9.5l6 6 6-6')]},
+    'collapse': {'group': 'social', 'els': [('s', 'M6 14.5l6-6 6 6')]},
     'reset': {'group': 'editor', 'els': [('s', 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3'), ('s', 'M4.5 3.5v3.2h3.2')]},
 }
