@@ -263,6 +263,20 @@ ICONS = {
         ('s', 'M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z')]},
     # Rising YuhTopics: a small up-and-forward arrow, never a number (owner, 2026-12-09).
     'rising': {'group': 'create', 'rtl': True, 'els': [('s', 'M6.5 17.5l11-11'), ('s', 'M9 6.5h8.5V15')]},
+    # ---------- Reactions (owner, 2026-12-09: 18 reactions, quick picks plus More; no hearts, likes, crowns or trophies) ----------
+    'react-funny': {'group': 'reactions', 'els': [('c', 12, 12, 8.5), ('s', 'M8 10.5a1.5 1.5 0 0 1 3 0M13 10.5a1.5 1.5 0 0 1 3 0'), ('s', 'M8 13.75h8a4 4 0 0 1-8 0z')]},
+    'react-inspiring': {'group': 'reactions', 'els': [('s', 'M12 3.5v3.5M12 17v3.5M3.5 12H7M17 12h3.5M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18'), ('c', 12, 12, 2.25)]},
+    'react-relaxing': {'group': 'reactions', 'els': [('s', 'M3.5 9.5c2-1.75 3.75-1.75 5.75 0s3.75 1.75 5.5 0 3.75-1.75 5.75 0'), ('s', 'M3.5 15c2-1.75 3.75-1.75 5.75 0s3.75 1.75 5.5 0 3.75-1.75 5.75 0')]},
+    'react-wow': {'group': 'reactions', 'els': [('c', 12, 12, 8.5), ('dot', 9, 9.75, 1.1), ('dot', 15, 9.75, 1.1), ('c', 12, 15, 2)]},
+    'react-moving': {'group': 'reactions', 'els': [('s', 'M12 3.5c3.25 4.25 5.75 7.25 5.75 10.25a5.75 5.75 0 0 1-11.5 0C6.25 10.75 8.75 7.75 12 3.5z')]},
+    'react-think': {'group': 'reactions', 'els': [('s', 'M7.5 14.5a5 5 0 0 1 .9-9.6 5.5 5.5 0 0 1 9.4 1.6 4 4 0 0 1-.8 8z'), ('dot', 7, 18, 1.4), ('dot', 4.5, 20.5, 1)]},
+    'react-new': {'group': 'reactions', 'els': [('s', 'M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6-5.6-1.9 5.6-1.9z'), ('s', 'M18.5 16v4M16.5 18h4')]},
+    'react-teach': {'group': 'reactions', 'els': [('s', 'M3 6.25c3-1 6-1 9 1 3-2 6-2 9-1v12c-3-1-6-1-9 1-3-2-6-2-9-1z'), ('s', 'M12 7.25v12')]},
+    'react-same': {'group': 'reactions', 'els': [('c', 9, 12, 5.25), ('c', 15, 12, 5.25)]},
+    'react-try': {'group': 'reactions', 'els': [('s', 'M3.75 12h16.5a8.25 8.25 0 0 1-16.5 0z'), ('s', 'M9 4.5c-.75 1 .75 2-.25 3.5M13 4.5c-.75 1 .75 2-.25 3.5')]},
+    'react-respect': {'group': 'reactions', 'els': [('s', 'M11 4c-1.75 2.25-4 5.25-4 8.25v5.25L11 15.5z'), ('s', 'M13 4c1.75 2.25 4 5.25 4 8.25v5.25L13 15.5z'), ('s', 'M5 20.5h14')]},
+    'react-brave': {'group': 'reactions', 'els': [('s', 'M2.5 20l6.5-10.5 4 6 2.25-3.25L21.5 20z'), ('s', 'M15 12.5V4l4 1.75-4 1.75')]},
+    'react-well-made': {'group': 'reactions', 'els': [('s', 'M14.5 4.25l5.25 5.25-9.5 9.5H5v-5.25z'), ('s', 'M12.25 6.5l5.25 5.25')]},
     # ---------- Editor tools (owner, 2026-12-09: minimal editors, one tool at a time) ----------
     'redo': {'group': 'editor', 'rtl': True, 'els': [('s', 'M15 14l5-5-5-5'), ('s', 'M20 9H10a6 6 0 0 0 0 12h3')]},
     'trim': {'group': 'editor', 'els': [
