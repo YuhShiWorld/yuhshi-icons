@@ -246,4 +246,21 @@ ICONS = {
         ('s', 'M6.2 8A7 7 0 1 1 5 12'), ('s', 'M5.5 4.5V8.5h4')]},
     'skip-forward': {'group': 'playback', 'els': [
         ('s', 'M17.8 8A7 7 0 1 0 19 12'), ('s', 'M18.5 4.5V8.5h-4')]},
+    # ---------- Create camera (owner, 2026-12-09: ＋ opens the camera; never mirrored except Undo) ----------
+    'flip-camera': {'group': 'create', 'els': [
+        ('s', 'M4 9a8 8 0 0 1 14.5-3.5L20 7'), ('s', 'M20 3v4h-4'),
+        ('s', 'M20 15a8 8 0 0 1-14.5 3.5L4 17'), ('s', 'M4 21v-4h4')]},
+    'timer': {'group': 'create', 'els': [('c', 12, 13.5, 7.5), ('s', 'M12 13.5V9.5M9.5 2.5h5')]},
+    'flash': {'group': 'create', 'els': [('s', 'M13.5 2.75L5.75 13.25h5.75l-1 8 7.75-10.5h-5.75z')]},
+    'music': {'group': 'create', 'els': [
+        ('s', 'M9 18V5.5l10-2V16'), ('c', 6.5, 18, 2.5), ('c', 16.5, 16, 2.5)]},
+    'enhance': {'group': 'create', 'els': [
+        ('s', 'M12 3.5l1.9 5.2 5.1 1.9-5.1 1.9L12 17.7l-1.9-5.2-5.1-1.9 5.1-1.9z'),
+        ('s', 'M18.5 16l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7z')]},
+    'undo': {'group': 'create', 'rtl': True, 'els': [('s', 'M9 14L4 9l5-5'), ('s', 'M4 9h10a6 6 0 0 1 0 12h-3')]},
+    'idea': {'group': 'create', 'els': [
+        ('s', 'M9 18h6M10 21h4'),
+        ('s', 'M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z')]},
+    # Rising YuhTopics: a small up-and-forward arrow, never a number (owner, 2026-12-09).
+    'rising': {'group': 'create', 'rtl': True, 'els': [('s', 'M6.5 17.5l11-11'), ('s', 'M9 6.5h8.5V15')]},
 }
