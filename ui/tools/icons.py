@@ -263,4 +263,14 @@ ICONS = {
         ('s', 'M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z')]},
     # Rising YuhTopics: a small up-and-forward arrow, never a number (owner, 2026-12-09).
     'rising': {'group': 'create', 'rtl': True, 'els': [('s', 'M6.5 17.5l11-11'), ('s', 'M9 6.5h8.5V15')]},
+    # ---------- Editor tools (owner, 2026-12-09: minimal editors, one tool at a time) ----------
+    'redo': {'group': 'editor', 'rtl': True, 'els': [('s', 'M15 14l5-5-5-5'), ('s', 'M20 9H10a6 6 0 0 0 0 12h3')]},
+    'trim': {'group': 'editor', 'els': [
+        ('c', 6.5, 6.5, 2.75), ('c', 6.5, 17.5, 2.75), ('s', 'M8.6 8.3L20 18.5M8.6 15.7L20 5.5')]},
+    'crop': {'group': 'editor', 'els': [('s', 'M6.5 2.5v15h15'), ('s', 'M2.5 6.5h15v15')]},
+    'light': {'group': 'editor', 'els': [
+        ('c', 12, 12, 4), ('s', 'M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4')]},
+    'filters': {'group': 'editor', 'els': [('c', 12, 8.5, 5), ('c', 8.5, 14.5, 5), ('c', 15.5, 14.5, 5)]},
+    'split': {'group': 'editor', 'els': [('s', 'M12 3v18'), ('s', 'M8.5 8.5L5 12l3.5 3.5M15.5 8.5L19 12l-3.5 3.5')]},
+    'reset': {'group': 'editor', 'els': [('s', 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3'), ('s', 'M4.5 3.5v3.2h3.2')]},
 }
