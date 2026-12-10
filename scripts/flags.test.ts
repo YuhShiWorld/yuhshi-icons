@@ -1,12 +1,12 @@
-// YuhShi country flags (owner, 2026-12-08): the 195 countries, our own set, decorative, safe to put side by side.
+// YuhShi country flags (owner, 2026-12-08): all 247 countries and territories (owner, 2026-12-10), our own set, decorative, safe to put side by side.
 import { readFileSync, readdirSync } from 'node:fs';
 import { strict as assert } from 'node:assert';
 import { flagCodes, isFlagCode, loadFlag } from '../flags/src/index';
 
 const countries = JSON.parse(readFileSync('flags/countries.json', 'utf8')) as Array<{ code: string }>;
-assert.equal(countries.length, 195, '193 UN members and 2 observers');
+assert.equal(countries.length, 247, 'the shared CruxOmni list: 195 countries and 52 territories');
 assert.deepEqual([...flagCodes], countries.map((c) => c.code));
-assert.equal(readdirSync('flags/svg').filter((f) => f.endsWith('.svg')).length, 195);
+assert.equal(readdirSync('flags/svg').filter((f) => f.endsWith('.svg')).length, 247);
 assert.ok(isFlagCode('ng') && isFlagCode('BR') && !isFlagCode('XX'));
 
 const seen = new Map<string, string>();
@@ -23,13 +23,14 @@ for (const code of flagCodes) {
   }
   assert.ok(svg.length < 200_000, `${code} stays under 200 KB`);
 }
-assert.ok(total < 1_400_000, 'the whole set stays under 1.4 MB, loaded one flag at a time');
+// The budget grew with the set (1.4 MB for 195 → 1.8 MB for 247); each flag still loads on its own.
+assert.ok(total < 1_800_000, 'the whole set stays under 1.8 MB, loaded one flag at a time');
 
 void (async () => {
   const ng = await loadFlag('ng');
   assert.ok(ng?.includes('#008753'), 'Nigeria loads by its code, in either case');
   assert.equal(await loadFlag('XX'), null);
-  console.log(`flags: ${flagCodes.length} countries, ${Math.round(total / 1024)} KB`);
+  console.log(`flags: ${flagCodes.length} countries and territories, ${Math.round(total / 1024)} KB`);
 })().catch((e) => {
   console.error(e);
   process.exit(1);
