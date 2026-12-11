@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1096 460" width="1096" height="460">
+<defs><symbol id="p-stone" viewBox="0 0 48 48"><defs><radialGradient id="ym-stone-stA" cx="38%" cy="32%" r="72%"><stop offset="0" stop-color="#E2E4E9"/><stop offset="0.4" stop-color="#A3A6AF"/><stop offset="1" stop-color="#55585F"/></radialGradient></defs><ellipse cx="24" cy="40" rx="14" ry="2.4" fill="#000" opacity=".12"/><path d="M9 31c-2-6.5 1.5-14 8.5-17 6.5-2.8 15-1.8 19.5 3 4.5 5 4.2 12.5-1 17.6-5 4.8-14 5.6-20 3.2C12.6 36.4 10 34 9 31z" fill="url(#ym-stone-stA)" stroke="#4A4D55" stroke-width=".8"/><ellipse cx="19" cy="19.5" rx="6.5" ry="2.4" transform="rotate(-22 19 19.5)" fill="#FFFFFF" opacity=".6"/><circle cx="27.5" cy="16.5" r="1.1" fill="#FFFFFF" opacity=".7"/></symbol><symbol id="p-iron" viewBox="0 0 48 48"><ellipse cx="24" cy="42" rx="14" ry="2.2" fill="#000" opacity=".12"/><path d="M13 13L27 8L26 22z" fill="#A7B0BD" stroke="#262B32" stroke-width=".6" stroke-linejoin="round"/><path d="M27 8L40 15L26 22z" fill="#7E8794" stroke="#262B32" stroke-width=".6" stroke-linejoin="round"/><path d="M40 15L41 31L26 22z" fill="#4A525D" stroke="#262B32" stroke-width=".6" stroke-linejoin="round"/><path d="M41 31L30 40L26 22z" fill="#363C45" stroke="#262B32" stroke-width=".6" stroke-linejoin="round"/><path d="M30 40L15 39L26 22z" fill="#59616C" stroke="#262B32" stroke-width=".6" stroke-linejoin="round"/><path d="M15 39L8 30L26 22z" fill="#6D7581" stroke="#262B32" stroke-width=".6" stroke-linejoin="round"/><path d="M8 30L13 13L26 22z" fill="#8E97A3" stroke="#262B32" stroke-width=".6" stroke-linejoin="round"/><path d="M14.5 13.2L26.5 9" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" opacity=".75"/><path d="M25.5 13.6L26.172 15.328L27.9 16L26.172 16.672L25.5 18.4L24.828 16.672L23.1 16L24.828 15.328z" fill="#FFFFFF" opacity="0.85"/></symbol><symbol id="p-copper" viewBox="0 0 48 48"><defs><linearGradient id="ym-copper-cuF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC09A"/><stop offset="0.3" stop-color="#D9784A"/><stop offset="0.65" stop-color="#8E3F1C"/><stop offset="1" stop-color="#C9744A"/></linearGradient><linearGradient id="ym-copper-cuT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE0CC"/><stop offset="1" stop-color="#D98A5F"/></linearGradient></defs><ellipse cx="24" cy="41.5" rx="20" ry="2.3" fill="#000" opacity=".14"/><path d="M4.5 38.5h39l-6.5-15.5h-26z" fill="url(#ym-copper-cuF)" stroke="#5E2810" stroke-width=".9" stroke-linejoin="round"/><path d="M11 23h26l-4-9.5h-18z" fill="url(#ym-copper-cuT)" stroke="#5E2810" stroke-width=".9" stroke-linejoin="round"/><path d="M17 15.2h7.6l-1.5 6.2h-8.3z" fill="#FFFFFF" opacity=".55"/><path d="M8.6 35.6l5-10.4" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" opacity=".5"/></symbol><symbol id="p-bronze" viewBox="0 0 48 48"><defs><linearGradient id="ym-bronze-brF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2D19E"/><stop offset="0.3" stop-color="#B9843E"/><stop offset="0.65" stop-color="#6E4A1C"/><stop offset="1" stop-color="#B98A48"/></linearGradient><linearGradient id="ym-bronze-brT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBE7C2"/><stop offset="1" stop-color="#C69652"/></linearGradient></defs><ellipse cx="24" cy="41.5" rx="20" ry="2.3" fill="#000" opacity=".14"/><path d="M4.5 38.5h39l-6.5-15.5h-26z" fill="url(#ym-bronze-brF)" stroke="#4E3310" stroke-width=".9" stroke-linejoin="round"/><path d="M11 23h26l-4-9.5h-18z" fill="url(#ym-bronze-brT)" stroke="#4E3310" stroke-width=".9" stroke-linejoin="round"/><path d="M17 15.2h7.6l-1.5 6.2h-8.3z" fill="#FFFFFF" opacity=".55"/><path d="M8.6 35.6l5-10.4" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" opacity=".5"/></symbol><symbol id="p-silver" viewBox="0 0 48 48"><defs><linearGradient id="ym-silver-agF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.3" stop-color="#D3D8E0"/><stop offset="0.65" stop-color="#868F9D"/><stop offset="1" stop-color="#DDE2E9"/></linearGradient><linearGradient id="ym-silver-agT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BCC3CE"/></linearGradient></defs><ellipse cx="24" cy="41.5" rx="20" ry="2.3" fill="#000" opacity=".14"/><path d="M4.5 38.5h39l-6.5-15.5h-26z" fill="url(#ym-silver-agF)" stroke="#59616E" stroke-width=".9" stroke-linejoin="round"/><path d="M11 23h26l-4-9.5h-18z" fill="url(#ym-silver-agT)" stroke="#59616E" stroke-width=".9" stroke-linejoin="round"/><path d="M17 15.2h7.6l-1.5 6.2h-8.3z" fill="#FFFFFF" opacity=".55"/><path d="M8.6 35.6l5-10.4" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" opacity=".5"/></symbol><symbol id="p-gold" viewBox="0 0 48 48"><defs><linearGradient id="ym-gold-auF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3B0"/><stop offset="0.3" stop-color="#F4C430"/><stop offset="0.65" stop-color="#A67608"/><stop offset="1" stop-color="#F2C84E"/></linearGradient><linearGradient id="ym-gold-auT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF8D2"/><stop offset="1" stop-color="#EEC23A"/></linearGradient></defs><ellipse cx="24" cy="41.5" rx="20" ry="2.3" fill="#000" opacity=".14"/><path d="M4.5 38.5h39l-6.5-15.5h-26z" fill="url(#ym-gold-auF)" stroke="#6E4D04" stroke-width=".9" stroke-linejoin="round"/><path d="M11 23h26l-4-9.5h-18z" fill="url(#ym-gold-auT)" stroke="#6E4D04" stroke-width=".9" stroke-linejoin="round"/><path d="M17 15.2h7.6l-1.5 6.2h-8.3z" fill="#FFFFFF" opacity=".55"/><path d="M8.6 35.6l5-10.4" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" opacity=".5"/><path d="M35 24.2L35.784 26.216L37.8 27L35.784 27.784L35 29.8L34.216 27.784L32.2 27L34.216 26.216z" fill="#FFFFFF" opacity="0.95"/></symbol><symbol id="p-platinum" viewBox="0 0 48 48"><defs><linearGradient id="ym-platinum-ptF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F7FF"/><stop offset="0.3" stop-color="#C9D2EA"/><stop offset="0.65" stop-color="#6F7C9E"/><stop offset="1" stop-color="#D6DDF0"/></linearGradient><linearGradient id="ym-platinum-ptT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9C4E0"/></linearGradient></defs><ellipse cx="24" cy="41.5" rx="20" ry="2.3" fill="#000" opacity=".14"/><path d="M4.5 38.5h39l-6.5-15.5h-26z" fill="url(#ym-platinum-ptF)" stroke="#46506E" stroke-width=".9" stroke-linejoin="round"/><path d="M11 23h26l-4-9.5h-18z" fill="url(#ym-platinum-ptT)" stroke="#46506E" stroke-width=".9" stroke-linejoin="round"/><path d="M17 15.2h7.6l-1.5 6.2h-8.3z" fill="#FFFFFF" opacity=".55"/><path d="M8.6 35.6l5-10.4" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" opacity=".5"/><path d="M17 31h14" stroke="#46506E" stroke-width="1" stroke-linecap="round" opacity=".45"/><path d="M36 22.8L36.896 25.104L39.2 26L36.896 26.896L36 29.2L35.104 26.896L32.8 26L35.104 25.104z" fill="#FFFFFF" opacity="1"/><path d="M12.5 29.6L13.032 30.968L14.4 31.5L13.032 32.032L12.5 33.4L11.968 32.032L10.6 31.5L11.968 30.968z" fill="#FFFFFF" opacity="0.95"/><path d="M30 9.4L30.448 10.552L31.6 11L30.448 11.448L30 12.6L29.552 11.448L28.4 11L29.552 10.552z" fill="#FFFFFF" opacity="0.9"/></symbol><symbol id="p-pearl" viewBox="0 0 48 48"><defs><radialGradient id="ym-pearl-prA" cx="38%" cy="32%" r="72%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.3" stop-color="#FBF6EF"/><stop offset="0.7" stop-color="#E6D6C4"/><stop offset="1" stop-color="#A8937B"/></radialGradient><linearGradient id="ym-pearl-prB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C3CF"/><stop offset="0.5" stop-color="#E9E3F7"/><stop offset="1" stop-color="#BDE9E3"/></linearGradient></defs><ellipse cx="24" cy="42" rx="11" ry="2" fill="#000" opacity=".14"/><circle cx="24" cy="24" r="16" fill="url(#ym-pearl-prA)" stroke="#8F7C66" stroke-width=".9"/><circle cx="24" cy="24" r="14.3" fill="none" stroke="url(#ym-pearl-prB)" stroke-width="2" opacity=".65"/><ellipse cx="18.5" cy="17" rx="5" ry="3.2" transform="rotate(-30 18.5 17)" fill="#FFFFFF" opacity=".95"/><circle cx="29" cy="31" r="1.4" fill="#FFFFFF" opacity=".7"/></symbol><symbol id="p-sapphire" viewBox="0 0 48 48"><defs><linearGradient id="ym-sapphire-saT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B5CCFF"/><stop offset="0.45" stop-color="#4D7FEA"/><stop offset="1" stop-color="#1C3E9E"/></linearGradient></defs><ellipse cx="24" cy="44.5" rx="12" ry="1.8" fill="#000" opacity=".14"/><polygon points="15,6 33,6 29.5,14 18.5,14" fill="#5C8DF2" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="33,6 42,15 34,18.5 29.5,14" fill="#1F44A8" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="42,15 42,33 34,29.5 34,18.5" fill="#3466D8" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="42,33 33,42 29.5,34 34,29.5" fill="#132F7A" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="33,42 15,42 18.5,34 29.5,34" fill="#2A56C4" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="15,42 6,33 14,29.5 18.5,34" fill="#18388F" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="6,33 6,15 14,18.5 14,29.5" fill="#4677E4" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="6,15 15,6 18.5,14 14,18.5" fill="#1A3D99" stroke="#10275F" stroke-width=".5" stroke-linejoin="round"/><polygon points="18.5,14 29.5,14 34,18.5 34,29.5 29.5,34 18.5,34 14,29.5 14,18.5" fill="url(#ym-sapphire-saT)" stroke="#10275F" stroke-width=".6" stroke-linejoin="round"/><polygon points="15,6 33,6 42,15 42,33 33,42 15,42 6,33 6,15" fill="none" stroke="#10275F" stroke-width=".9" stroke-linejoin="round"/><path d="M19 16.5l6-1" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" opacity=".85"/><path d="M30 16L30.84 18.16L33 19L30.84 19.84L30 22L29.16 19.84L27 19L29.16 18.16z" fill="#FFFFFF" opacity="1"/><path d="M17 35.4L17.448 36.552L18.6 37L17.448 37.448L17 38.6L16.552 37.448L15.4 37L16.552 36.552z" fill="#FFFFFF" opacity="0.8"/></symbol><symbol id="p-ruby" viewBox="0 0 48 48"><defs><linearGradient id="ym-ruby-ruT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC2CC"/><stop offset="0.45" stop-color="#EC3D5A"/><stop offset="1" stop-color="#8E0C22"/></linearGradient></defs><ellipse cx="24" cy="44.5" rx="12" ry="1.8" fill="#000" opacity=".14"/><polygon points="24.0,5.0 32.0,7.5 28.0,15.3 24.0,14.0" fill="#F0536C" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="32.0,7.5 37.9,14.5 30.9,19.0 28.0,15.3" fill="#8E0C22" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="37.9,14.5 40.0,24.0 32.0,24.0 30.9,19.0" fill="#D2213F" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="40.0,24.0 37.9,33.5 30.9,29.0 32.0,24.0" fill="#6E0A1B" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="37.9,33.5 32.0,40.5 28.0,32.7 30.9,29.0" fill="#E23A55" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="32.0,40.5 24.0,43.0 24.0,34.0 28.0,32.7" fill="#A3132C" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="24.0,43.0 16.0,40.5 20.0,32.7 24.0,34.0" fill="#F0536C" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="16.0,40.5 10.1,33.5 17.1,29.0 20.0,32.7" fill="#8E0C22" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="10.1,33.5 8.0,24.0 16.0,24.0 17.1,29.0" fill="#D2213F" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="8.0,24.0 10.1,14.5 17.1,19.0 16.0,24.0" fill="#6E0A1B" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="10.1,14.5 16.0,7.5 20.0,15.3 17.1,19.0" fill="#E23A55" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="16.0,7.5 24.0,5.0 24.0,14.0 20.0,15.3" fill="#A3132C" stroke="#5A0613" stroke-width=".5" stroke-linejoin="round"/><polygon points="24.0,14.0 28.0,15.3 30.9,19.0 32.0,24.0 30.9,29.0 28.0,32.7 24.0,34.0 20.0,32.7 17.1,29.0 16.0,24.0 17.1,19.0 20.0,15.3" fill="url(#ym-ruby-ruT)" stroke="#5A0613" stroke-width=".6" stroke-linejoin="round"/><polygon points="24.0,5.0 32.0,7.5 37.9,14.5 40.0,24.0 37.9,33.5 32.0,40.5 24.0,43.0 16.0,40.5 10.1,33.5 8.0,24.0 10.1,14.5 16.0,7.5" fill="none" stroke="#5A0613" stroke-width=".9" stroke-linejoin="round"/><path d="M28.5 14L29.34 16.16L31.5 17L29.34 17.84L28.5 20L27.66 17.84L25.5 17L27.66 16.16z" fill="#FFFFFF" opacity="1"/><path d="M17.5 30.4L17.948 31.552L19.1 32L17.948 32.448L17.5 33.6L17.052 32.448L15.9 32L17.052 31.552z" fill="#FFFFFF" opacity="0.8"/></symbol><symbol id="p-diamond" viewBox="0 0 48 48"><ellipse cx="24" cy="45.5" rx="10" ry="1.6" fill="#000" opacity=".14"/><polygon points="5,21 13,13 14,21" fill="#E8F7FF" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="13,13 19,13 14,21" fill="#FFFFFF" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="19,13 14,21 24,21" fill="#BFE6FA" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="19,13 29,13 24,21" fill="#F4FBFF" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="29,13 24,21 34,21" fill="#A9DCF5" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="29,13 35,13 34,21" fill="#FFFFFF" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="35,13 43,21 34,21" fill="#CDEEFC" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="5,21 14,21 24,43" fill="#9ED6F2" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="14,21 24,21 24,43" fill="#E6F7FF" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="24,21 34,21 24,43" fill="#B6E3F8" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="34,21 43,21 24,43" fill="#7CC2EA" stroke="#5F9CC6" stroke-width=".5" stroke-linejoin="round"/><polygon points="13,13 35,13 43,21 24,43 5,21" fill="none" stroke="#4A88B5" stroke-width=".9" stroke-linejoin="round"/><path d="M36 4.4L37.008 6.992L39.6 8L37.008 9.008000000000001L36 11.6L34.992 9.008000000000001L32.4 8L34.992 6.992z" fill="#FFFFFF" opacity="1"/><path d="M10 25L10.56 26.44L12 27L10.56 27.56L10 29L9.44 27.56L8 27L9.44 26.44z" fill="#FFFFFF" opacity="0.9"/><path d="M29 28.4L29.448 29.552L30.6 30L29.448 30.448L29 31.6L28.552 30.448L27.4 30L28.552 29.552z" fill="#FFFFFF" opacity="0.8"/></symbol></defs>
+<rect x="0" y="0" width="1096" height="230" fill="#F6F7FB"/>
+<text x="68" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Stone</text>
+<use href="#p-stone" x="44.0" y="44" width="48" height="48"/>
+<use href="#p-stone" x="52.0" y="98" width="32" height="32"/>
+<use href="#p-stone" x="56.0" y="136" width="24" height="24"/>
+<use href="#p-stone" x="58.0" y="164" width="20" height="20"/>
+<use href="#p-stone" x="60.0" y="188" width="16" height="16"/>
+<text x="164" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Iron</text>
+<use href="#p-iron" x="140.0" y="44" width="48" height="48"/>
+<use href="#p-iron" x="148.0" y="98" width="32" height="32"/>
+<use href="#p-iron" x="152.0" y="136" width="24" height="24"/>
+<use href="#p-iron" x="154.0" y="164" width="20" height="20"/>
+<use href="#p-iron" x="156.0" y="188" width="16" height="16"/>
+<text x="260" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Copper</text>
+<use href="#p-copper" x="236.0" y="44" width="48" height="48"/>
+<use href="#p-copper" x="244.0" y="98" width="32" height="32"/>
+<use href="#p-copper" x="248.0" y="136" width="24" height="24"/>
+<use href="#p-copper" x="250.0" y="164" width="20" height="20"/>
+<use href="#p-copper" x="252.0" y="188" width="16" height="16"/>
+<text x="356" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Bronze</text>
+<use href="#p-bronze" x="332.0" y="44" width="48" height="48"/>
+<use href="#p-bronze" x="340.0" y="98" width="32" height="32"/>
+<use href="#p-bronze" x="344.0" y="136" width="24" height="24"/>
+<use href="#p-bronze" x="346.0" y="164" width="20" height="20"/>
+<use href="#p-bronze" x="348.0" y="188" width="16" height="16"/>
+<text x="452" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Silver</text>
+<use href="#p-silver" x="428.0" y="44" width="48" height="48"/>
+<use href="#p-silver" x="436.0" y="98" width="32" height="32"/>
+<use href="#p-silver" x="440.0" y="136" width="24" height="24"/>
+<use href="#p-silver" x="442.0" y="164" width="20" height="20"/>
+<use href="#p-silver" x="444.0" y="188" width="16" height="16"/>
+<text x="548" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Gold</text>
+<use href="#p-gold" x="524.0" y="44" width="48" height="48"/>
+<use href="#p-gold" x="532.0" y="98" width="32" height="32"/>
+<use href="#p-gold" x="536.0" y="136" width="24" height="24"/>
+<use href="#p-gold" x="538.0" y="164" width="20" height="20"/>
+<use href="#p-gold" x="540.0" y="188" width="16" height="16"/>
+<text x="644" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Platinum</text>
+<use href="#p-platinum" x="620.0" y="44" width="48" height="48"/>
+<use href="#p-platinum" x="628.0" y="98" width="32" height="32"/>
+<use href="#p-platinum" x="632.0" y="136" width="24" height="24"/>
+<use href="#p-platinum" x="634.0" y="164" width="20" height="20"/>
+<use href="#p-platinum" x="636.0" y="188" width="16" height="16"/>
+<text x="740" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Pearl</text>
+<use href="#p-pearl" x="716.0" y="44" width="48" height="48"/>
+<use href="#p-pearl" x="724.0" y="98" width="32" height="32"/>
+<use href="#p-pearl" x="728.0" y="136" width="24" height="24"/>
+<use href="#p-pearl" x="730.0" y="164" width="20" height="20"/>
+<use href="#p-pearl" x="732.0" y="188" width="16" height="16"/>
+<text x="836" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Sapphire</text>
+<use href="#p-sapphire" x="812.0" y="44" width="48" height="48"/>
+<use href="#p-sapphire" x="820.0" y="98" width="32" height="32"/>
+<use href="#p-sapphire" x="824.0" y="136" width="24" height="24"/>
+<use href="#p-sapphire" x="826.0" y="164" width="20" height="20"/>
+<use href="#p-sapphire" x="828.0" y="188" width="16" height="16"/>
+<text x="932" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Ruby</text>
+<use href="#p-ruby" x="908.0" y="44" width="48" height="48"/>
+<use href="#p-ruby" x="916.0" y="98" width="32" height="32"/>
+<use href="#p-ruby" x="920.0" y="136" width="24" height="24"/>
+<use href="#p-ruby" x="922.0" y="164" width="20" height="20"/>
+<use href="#p-ruby" x="924.0" y="188" width="16" height="16"/>
+<text x="1028" y="28" fill="#17192A" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Diamond</text>
+<use href="#p-diamond" x="1004.0" y="44" width="48" height="48"/>
+<use href="#p-diamond" x="1012.0" y="98" width="32" height="32"/>
+<use href="#p-diamond" x="1016.0" y="136" width="24" height="24"/>
+<use href="#p-diamond" x="1018.0" y="164" width="20" height="20"/>
+<use href="#p-diamond" x="1020.0" y="188" width="16" height="16"/>
+<rect x="0" y="230" width="1096" height="230" fill="#171923"/>
+<text x="68" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Stone</text>
+<use href="#p-stone" x="44.0" y="274" width="48" height="48"/>
+<use href="#p-stone" x="52.0" y="328" width="32" height="32"/>
+<use href="#p-stone" x="56.0" y="366" width="24" height="24"/>
+<use href="#p-stone" x="58.0" y="394" width="20" height="20"/>
+<use href="#p-stone" x="60.0" y="418" width="16" height="16"/>
+<text x="164" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Iron</text>
+<use href="#p-iron" x="140.0" y="274" width="48" height="48"/>
+<use href="#p-iron" x="148.0" y="328" width="32" height="32"/>
+<use href="#p-iron" x="152.0" y="366" width="24" height="24"/>
+<use href="#p-iron" x="154.0" y="394" width="20" height="20"/>
+<use href="#p-iron" x="156.0" y="418" width="16" height="16"/>
+<text x="260" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Copper</text>
+<use href="#p-copper" x="236.0" y="274" width="48" height="48"/>
+<use href="#p-copper" x="244.0" y="328" width="32" height="32"/>
+<use href="#p-copper" x="248.0" y="366" width="24" height="24"/>
+<use href="#p-copper" x="250.0" y="394" width="20" height="20"/>
+<use href="#p-copper" x="252.0" y="418" width="16" height="16"/>
+<text x="356" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Bronze</text>
+<use href="#p-bronze" x="332.0" y="274" width="48" height="48"/>
+<use href="#p-bronze" x="340.0" y="328" width="32" height="32"/>
+<use href="#p-bronze" x="344.0" y="366" width="24" height="24"/>
+<use href="#p-bronze" x="346.0" y="394" width="20" height="20"/>
+<use href="#p-bronze" x="348.0" y="418" width="16" height="16"/>
+<text x="452" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Silver</text>
+<use href="#p-silver" x="428.0" y="274" width="48" height="48"/>
+<use href="#p-silver" x="436.0" y="328" width="32" height="32"/>
+<use href="#p-silver" x="440.0" y="366" width="24" height="24"/>
+<use href="#p-silver" x="442.0" y="394" width="20" height="20"/>
+<use href="#p-silver" x="444.0" y="418" width="16" height="16"/>
+<text x="548" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Gold</text>
+<use href="#p-gold" x="524.0" y="274" width="48" height="48"/>
+<use href="#p-gold" x="532.0" y="328" width="32" height="32"/>
+<use href="#p-gold" x="536.0" y="366" width="24" height="24"/>
+<use href="#p-gold" x="538.0" y="394" width="20" height="20"/>
+<use href="#p-gold" x="540.0" y="418" width="16" height="16"/>
+<text x="644" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Platinum</text>
+<use href="#p-platinum" x="620.0" y="274" width="48" height="48"/>
+<use href="#p-platinum" x="628.0" y="328" width="32" height="32"/>
+<use href="#p-platinum" x="632.0" y="366" width="24" height="24"/>
+<use href="#p-platinum" x="634.0" y="394" width="20" height="20"/>
+<use href="#p-platinum" x="636.0" y="418" width="16" height="16"/>
+<text x="740" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Pearl</text>
+<use href="#p-pearl" x="716.0" y="274" width="48" height="48"/>
+<use href="#p-pearl" x="724.0" y="328" width="32" height="32"/>
+<use href="#p-pearl" x="728.0" y="366" width="24" height="24"/>
+<use href="#p-pearl" x="730.0" y="394" width="20" height="20"/>
+<use href="#p-pearl" x="732.0" y="418" width="16" height="16"/>
+<text x="836" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Sapphire</text>
+<use href="#p-sapphire" x="812.0" y="274" width="48" height="48"/>
+<use href="#p-sapphire" x="820.0" y="328" width="32" height="32"/>
+<use href="#p-sapphire" x="824.0" y="366" width="24" height="24"/>
+<use href="#p-sapphire" x="826.0" y="394" width="20" height="20"/>
+<use href="#p-sapphire" x="828.0" y="418" width="16" height="16"/>
+<text x="932" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Ruby</text>
+<use href="#p-ruby" x="908.0" y="274" width="48" height="48"/>
+<use href="#p-ruby" x="916.0" y="328" width="32" height="32"/>
+<use href="#p-ruby" x="920.0" y="366" width="24" height="24"/>
+<use href="#p-ruby" x="922.0" y="394" width="20" height="20"/>
+<use href="#p-ruby" x="924.0" y="418" width="16" height="16"/>
+<text x="1028" y="258" fill="#F7F8FC" font-family="Figtree, system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Diamond</text>
+<use href="#p-diamond" x="1004.0" y="274" width="48" height="48"/>
+<use href="#p-diamond" x="1012.0" y="328" width="32" height="32"/>
+<use href="#p-diamond" x="1016.0" y="366" width="24" height="24"/>
+<use href="#p-diamond" x="1018.0" y="394" width="20" height="20"/>
+<use href="#p-diamond" x="1020.0" y="418" width="16" height="16"/>
+</svg>
