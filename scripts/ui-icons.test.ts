@@ -6,6 +6,7 @@ const failures: string[] = [];
 const expect = (ok: boolean, msg: string) => { if (!ok) failures.push(msg); };
 
 const tabs: IconName[] = ['world', 'discover', 'yuhshi', 'phrasebook', 'profile'];
+// No icon is named for popularity. The heart is drawn only inside YuhLike (rail-react) and YuhGifts (rail-gift) (owner, 2026-12-11).
 const forbidden = ['heart', 'like', 'crown', 'trophy', 'flame', 'fire', 'follower', 'rank'];
 
 expect(iconNames.length >= 66, `expected at least 66 icons, got ${iconNames.length}`);
@@ -26,6 +27,11 @@ expect(!icons.search.mirrorInRtl, 'search must not mirror');
 // The docked writing bar and YuhShi's own stickers (owner, 2026-12-11).
 for (const n of ['camera', 'emoji', 'sticker', 'send'] as IconName[]) expect(icons[n]?.group === 'compose', `"${n}" belongs to the writing bar`);
 expect(icons.send.mirrorInRtl, 'send must mirror in RTL');
+// The viewer's actions (owner, 2026-12-11): YuhLike fills when you've reacted; YuhReply, YuhShare and Send mirror in RTL.
+expect(!!icons['rail-react'].active && iconSvg('rail-react', true) !== icons['rail-react'].svg, 'YuhLike (rail-react) needs its reacted (filled) version');
+for (const n of ['reply', 'share', 'rail-share', 'send'] as IconName[]) expect(icons[n].mirrorInRtl, `"${n}" must mirror in RTL`);
+expect(icons.reply.svg !== icons.undo.svg, 'YuhReply must not look like Undo');
+expect(icons.share.svg.replace(/<title>.*?<\/title>|aria-label="[^"]*"/g, '') === icons['rail-share'].svg.replace(/<title>.*?<\/title>|aria-label="[^"]*"/g, ''), 'Share and the rail share are the same YuhShare drawing');
 const stickers = iconNames.filter((n) => n.startsWith('sticker-'));
 expect(stickers.length === 134, `expected 134 stickers, got ${stickers.length}`);
 for (const n of stickers) expect(icons[n].group === 'stickers' && icons[n].svg.includes('fill-opacity="0.16"'), `"${n}" is a sticker with its tint`);
