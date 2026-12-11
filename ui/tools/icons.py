@@ -297,6 +297,12 @@ ICONS = {
         ('s', 'M8.5 7.5L10 5h4l1.5 2.5'), ('c', 12, 13, 3.25), ('dot', 17.75, 10.25, 0.9)]},
     'emoji': {'group': 'compose', 'els': [
         ('c', 12, 12, 8.5), ('dot', 9, 10, 1.1), ('dot', 15, 10, 1.1), ('s', 'M8.5 14a4 4 0 0 0 7 0')]},
+    # Back to typing (owner, 2026-12-11): while the emoji, sticker or attach panel stands where the keyboard was, its
+    # button turns into a keyboard, which closes the panel and brings the keyboard back.
+    'keyboard': {'group': 'compose', 'els': [
+        ('s', 'M4.75 6.5h14.5a2.25 2.25 0 0 1 2.25 2.25v7.5a2.25 2.25 0 0 1-2.25 2.25H4.75A2.25 2.25 0 0 1 2.5 16.25v-7.5A2.25 2.25 0 0 1 4.75 6.5z'),
+        ('dot', 6.75, 10, 0.95), ('dot', 10.25, 10, 0.95), ('dot', 13.75, 10, 0.95), ('dot', 17.25, 10, 0.95),
+        ('dot', 8.5, 12.75, 0.95), ('dot', 12, 12.75, 0.95), ('dot', 15.5, 12.75, 0.95), ('s', 'M8.5 15.5h7')]},
     'sticker': {'group': 'compose', 'els': [
         ('s', 'M6 3.5h12A2.5 2.5 0 0 1 20.5 6v7L13 20.5H6A2.5 2.5 0 0 1 3.5 18V6A2.5 2.5 0 0 1 6 3.5z'),
         ('s', 'M13 20.5V16a3 3 0 0 1 3-3h4.5'), ('dot', 8, 8.25, 1), ('dot', 12.5, 8.25, 1), ('s', 'M7.5 11.25a3.25 3.25 0 0 0 5.5 0')]},
