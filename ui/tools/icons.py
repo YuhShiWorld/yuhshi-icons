@@ -41,33 +41,33 @@ ICONS = {
         ('s', 'M12 3.75a8.25 8.25 0 1 1 0 16.5a8.25 8.25 0 1 1 0-16.5z'), ('s', 'M9.25 9.25h5.5v5.5h-5.5z')],
         'active': [('t', 'M9.25 9.25h5.5v5.5h-5.5z')]},
     # The viewer's rail (owner, 2026-12-03, like the TikTok rail): solid glyphs drawn white over the video, no words.
+    # The viewer's actions and their names (owner, 2026-12-11, from the owner's own drawing): YuhLike, YuhComment, YuhGift,
+    # YuhShare, YuhSave, plus YuhReply and Send below. One family: open strokes, the YuhShi curl at the end of a line and
+    # the dot (the YuhShi head). Drawn white over the video with a soft shadow, no words. Keys stay as they were.
     'rail-react': {'group': 'rail', 'els': [
-        # A passport stamp: YuhShi's own reaction, pressed onto the video.
-        ('f', 'M12 2.75a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 1 1 0-5.5z'), ('f', 'M10.6 8.25h2.8v3.75h-2.8z'),
-        ('f', 'M6.5 12h11a1.5 1.5 0 0 1 1.5 1.5v3.75H5V13.5A1.5 1.5 0 0 1 6.5 12z'), ('s', 'M5 20.5h14')]},
+        # YuhLike: the owner's heart, its right side opening into the YuhShi curl (owner, 2026-12-11: the heart is allowed
+        # here and in YuhGift only; reactions stay private, totals for the creator only, never a public count).
+        ('s', 'M12 7.6C10.6 4.6 6.4 4 4.7 6.8C3 9.6 4.6 12.7 7.6 15.4'), ('s', 'M12 7.6C13.4 4.6 17.6 4 19.3 6.8C20.6 9 20 11.3 18.4 13.1'),
+        ('s', 'M7.6 15.4C9.8 17.6 11.9 19.6 14.6 19.6C16.5 19.6 17.8 18.4 17.6 17C17.4 15.8 16 15.3 15.2 16C14.6 16.6 15 17.4 15.7 17.3')],
+        # Reacted: the heart fills solid, so the state reads at once over any video (a 16% tint vanishes in white).
+        'active': [('f', 'M12 7.6C10.6 4.6 6.4 4 4.7 6.8C3 9.6 4.6 12.7 7.6 15.4C9.4 17.2 11 18.6 12.9 19.2C13 17.9 13.5 16.1 14.8 15C16 14 17.4 13.9 18.4 13.1C20 11.3 20.6 9 19.3 6.8C17.6 4 13.4 4.6 12 7.6z')]},
     'rail-comments': {'group': 'rail', 'els': [
-        # Two voices meeting: a solid bubble in front of an open one, talk between countries.
-        ('s', 'M15.5 3.5h4A1.5 1.5 0 0 1 21 5v5a1.5 1.5 0 0 1-1.5 1.5'),
-        ('fe', 'M5 6.5h10A2 2 0 0 1 17 8.5v7a2 2 0 0 1-2 2H10.5L6.5 21v-3.5H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z'
-               'M7 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z'
-               'M10 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z'
-               'M13 11a1.1 1.1 0 1 0 0 2.2a1.1 1.1 0 1 0 0-2.2z')]},
+        # YuhComment: a round bubble with two dots, two people talking, its tail rolling into the curl.
+        ('s', 'M10.5 18.04A8 6.75 0 1 0 6.2 15.66C7.4 16.6 7.7 18.3 6.7 19.3C5.9 20.1 4.5 19.8 4.4 18.8C4.3 18 5.1 17.6 5.6 18.1'),
+        ('dot', 9.9, 11.6, 1.2), ('dot', 15.1, 11.6, 1.2)]},
     'rail-gift': {'group': 'rail', 'els': [
-        # YuhGifts: a solid gift with the ribbon cut through it and a bow of two wings, like the Wingspark gift.
-        ('s', 'M12 7C10.6 4.2 7.2 3.6 7.2 5.6c0 1.2 2.1 1.4 4.8 1.4z'), ('s', 'M12 7c1.4-2.8 4.8-3.4 4.8-1.4 0 1.2-2.1 1.4-4.8 1.4z'),
-        ('fe', 'M4.75 7.5h14.5a1 1 0 0 1 1 1V11a.75.75 0 0 1-.75.75H4.5A.75.75 0 0 1 3.75 11V8.5a1 1 0 0 1 1-1z'
-               'M11.1 7.5h1.8v4.25h-1.1z'),
-        ('fe', 'M5 12.75h14v6.5a1.75 1.75 0 0 1-1.75 1.75H6.75A1.75 1.75 0 0 1 5 19.25z'
-               'M11.1 12.75h1.8V21h-1.8z')]},
-    'rail-share': {'group': 'rail', 'els': [
-        # Share out: the video's frame with a solid arrow leaving it for another platform.
-        ('s', 'M11 4.5H6.5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V13'),
-        ('f', 'M14.25 2.75h7v7l-2.6-2.6-5.2 5.2a1.25 1.25 0 0 1-1.8-1.8l5.2-5.2z')], 'rtl': True},
+        # YuhGifts: a pouch tied with the YuhShi curl, a small heart inside.
+        ('s', 'M9.6 8.4C6.7 10.4 4.5 13.4 4.5 16.6C4.5 19.4 7.3 20.5 12 20.5S19.5 19.4 19.5 16.6C19.5 13.4 17.4 10.4 14.6 8.4'),
+        ('s', 'M14.4 8.3C15.7 6.9 15.5 4.3 13.4 3.6C11.5 3 9.8 4.4 10.1 6C10.4 7.2 11.9 7.4 12.4 6.4'),
+        ('s', 'M12 17.4L10.2 15.6A1.25 1.25 0 0 1 12 13.9A1.25 1.25 0 0 1 13.8 15.6Z')]},
+    'rail-share': {'group': 'rail', 'rtl': True, 'els': [
+        # YuhShare: you (the solid dot) linked out to two others.
+        ('dot', 6, 12, 2.6), ('c', 17.75, 5.75, 2.5), ('c', 17.75, 18.25, 2.5),
+        ('s', 'M8.6 10.6C10.9 9.2 13 8 15.4 6.95'), ('s', 'M8.6 13.4C10.9 14.8 13 16 15.4 17.05')]},
     'rail-save': {'group': 'rail', 'els': [
-        # Save to phone: a solid phone with the arrow cut into it.
-        ('fe', 'M8 2.5h8A2.25 2.25 0 0 1 18.25 4.75v14.5A2.25 2.25 0 0 1 16 21.5H8a2.25 2.25 0 0 1-2.25-2.25V4.75A2.25 2.25 0 0 1 8 2.5z'
-               'M11.1 6.5v5.4H9.2L12 15.2l2.8-3.3h-1.9V6.5z'
-               'M10.5 18h3a.6.6 0 0 1 0 1.2h-3a.6.6 0 0 1 0-1.2z')]},
+        # YuhSave: a bookmark whose notch is the YuhShi mark's two arms, the head above. Still saves to the phone.
+        ('s', 'M6.25 19.75V5.5A1.75 1.75 0 0 1 8 3.75H16A1.75 1.75 0 0 1 17.75 5.5V19.75C15.7 17.8 13.8 16.4 12 15.6C10.2 16.4 8.3 17.8 6.25 19.75Z'),
+        ('dot', 12, 10, 1.6)]},
     'rail-more': {'group': 'rail', 'els': [
         # More: three stamps' worth of dots, the middle one the largest.
         ('dot', 4.75, 12, 1.85), ('dot', 12, 12, 2.4), ('dot', 19.25, 12, 1.85)]},
@@ -223,8 +223,10 @@ ICONS = {
     'forward': {'group': 'ui', 'els': [('s', 'M9 5l7 7-7 7')], 'rtl': True},
     'check': {'group': 'ui', 'els': [('s', 'M5 12.5l4.5 4.5L19 7.5')]},
     'more': {'group': 'ui', 'els': [('dot', 5.5, 12, 1.6), ('dot', 12, 12, 1.6), ('dot', 18.5, 12, 1.6)]},
-    'share': {'group': 'ui', 'els': [
-        ('s', 'M12 15V3.5M8 7.5l4-4 4 4'), ('s', 'M5 12.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-6.5')]},
+    # Share anywhere it is offered is YuhShare (owner, 2026-12-11): the same drawing as the rail's.
+    'share': {'group': 'ui', 'rtl': True, 'els': [
+        ('dot', 6, 12, 2.6), ('c', 17.75, 5.75, 2.5), ('c', 17.75, 18.25, 2.5),
+        ('s', 'M8.6 10.6C10.9 9.2 13 8 15.4 6.95'), ('s', 'M8.6 13.4C10.9 14.8 13 16 15.4 17.05')]},
     'edit': {'group': 'ui', 'els': [('s', 'M14.5 5.5l4 4L9 19H5v-4z'), ('s', 'M13 20h7')]},
     'delete': {'group': 'ui', 'els': [
         ('s', 'M4.5 7h15M9.5 7V4.5h5V7'),
@@ -287,7 +289,10 @@ ICONS = {
     'filters': {'group': 'editor', 'els': [('c', 12, 8.5, 5), ('c', 8.5, 14.5, 5), ('c', 15.5, 14.5, 5)]},
     'split': {'group': 'editor', 'els': [('s', 'M12 3v18'), ('s', 'M8.5 8.5L5 12l3.5 3.5M15.5 8.5L19 12l-3.5 3.5')]},
     # Replies in comment threads (owner, 2026-12-09): reply arrow (mirrored right to left), fold and unfold.
-    'reply': {'group': 'social', 'rtl': True, 'els': [('s', 'M10 5L4 11l6 6'), ('s', 'M4 11h9a7 7 0 0 1 7 7v1')]},
+    # YuhReply (owner, 2026-12-11): a loop out and back, an arrowhead at each end, so it never reads as the editor's Undo.
+    'reply': {'group': 'social', 'rtl': True, 'els': [
+        ('s', 'M6.5 8.6C8.2 7.2 10.6 6.5 13.5 6.5C17.4 6.5 20 8.9 20 12S17.4 17.5 13.5 17.5H7.25'),
+        ('s', 'M7.6 4.4L6.3 8.9L10.9 9.3'), ('s', 'M10.4 14.6L6.6 17.5L9 21')]},
     'expand': {'group': 'social', 'els': [('s', 'M6 9.5l6 6 6-6')]},
     'collapse': {'group': 'social', 'els': [('s', 'M6 14.5l6-6 6 6')]},
     'reset': {'group': 'editor', 'els': [('s', 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3'), ('s', 'M4.5 3.5v3.2h3.2')]},
@@ -297,14 +302,22 @@ ICONS = {
         ('s', 'M8.5 7.5L10 5h4l1.5 2.5'), ('c', 12, 13, 3.25), ('dot', 17.75, 10.25, 0.9)]},
     'emoji': {'group': 'compose', 'els': [
         ('c', 12, 12, 8.5), ('dot', 9, 10, 1.1), ('dot', 15, 10, 1.1), ('s', 'M8.5 14a4 4 0 0 0 7 0')]},
+    # Back to typing (owner, 2026-12-11): while the emoji, sticker or attach panel stands where the keyboard was, its
+    # button turns into a keyboard, which closes the panel and brings the keyboard back.
+    'keyboard': {'group': 'compose', 'els': [
+        ('s', 'M4.75 6.5h14.5a2.25 2.25 0 0 1 2.25 2.25v7.5a2.25 2.25 0 0 1-2.25 2.25H4.75A2.25 2.25 0 0 1 2.5 16.25v-7.5A2.25 2.25 0 0 1 4.75 6.5z'),
+        ('dot', 6.75, 10, 0.95), ('dot', 10.25, 10, 0.95), ('dot', 13.75, 10, 0.95), ('dot', 17.25, 10, 0.95),
+        ('dot', 8.5, 12.75, 0.95), ('dot', 12, 12.75, 0.95), ('dot', 15.5, 12.75, 0.95), ('s', 'M8.5 15.5h7')]},
     'sticker': {'group': 'compose', 'els': [
         ('s', 'M6 3.5h12A2.5 2.5 0 0 1 20.5 6v7L13 20.5H6A2.5 2.5 0 0 1 3.5 18V6A2.5 2.5 0 0 1 6 3.5z'),
         ('s', 'M13 20.5V16a3 3 0 0 1 3-3h4.5'), ('dot', 8, 8.25, 1), ('dot', 12.5, 8.25, 1), ('s', 'M7.5 11.25a3.25 3.25 0 0 0 5.5 0')]},
-    # Send (owner, 2026-12-11: "make that of YuhShi unique to YuhShi", not the paper plane): the YuhShi mark's two
-    # curved arms turned on their side to point the way, carrying the head (the i-dot) out ahead of them.
+    # Send (owner, 2026-12-11, from the owner's drawing; replaces the sideways mark of the same morning): one arm sweeps
+    # to the point, the other starts in the YuhShi curl and waves under it, the head (dot) riding between.
     'send': {'group': 'compose', 'rtl': True, 'els': [
-        ('s', 'M3.75 12h11.5'), ('s', 'M9.25 5c.6 3.75 2.75 6.2 6 7'), ('s', 'M9.25 19c.6-3.75 2.75-6.2 6-7'),
-        ('dot', 19.25, 12, 2)]},
+        # Owner's paper plane (2026-12-11, "Refine this same way for the send", then "Make it cleaner"): the plane, one
+        # fold and the YuhShi curl trailing from the fold. Name stays Send.
+        ('s', 'M3 9.75L20.5 3.75L16 17.25L11.5 13.25Z'), ('s', 'M20.5 3.75L11.5 13.25'),
+        ('s', 'M11.5 13.25C10.9 16.6 8.9 19.5 6.6 19.5C5.1 19.5 4.25 18.5 4.25 17.4C4.25 16.4 5 15.8 5.85 15.8C6.6 15.8 7.1 16.3 7.05 16.9')]},
     # ---------- YuhShi stickers (owner, 2026-12-11: our own set in the icon style, no outside service). Shown large
     # (72-96 px) in the brand colour; greetings, feelings, food, travel and learning. No hearts, likes, crowns or trophies.
     'sticker-good-morning': {'group': 'stickers', 'els': [

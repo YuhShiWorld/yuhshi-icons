@@ -15,13 +15,13 @@ Interface icons for every YuhShi surface (Android, iOS, web, Lite). Brand assets
 | Selected state | Tab icons have an `-active` version: the same outline plus a 16% tint fill. Render it in the brand colour (`theme.brand.text`) |
 | Faded parts | 35% opacity strokes show missing parts (weak-connection) |
 | RTL | `back` and `forward` mirror in right-to-left languages (`mirrorInRtl: true`) |
-| Never | Hearts, likes, follower counts, flames, crowns or trophies: YuhShi has no popularity metrics |
+| Never | Like counts, follower counts, flames, crowns or trophies: YuhShi has no popularity metrics. The heart appears only in YuhLike and YuhGifts (owner, 2026-12-11), never as a count |
 
 ## Sizes
 
 24 px default; 20 px in dense lists; 28–32 px for the tab bar on large text settings. Touch targets stay at least 44 × 44 regardless of icon size. Icons scale with the user's text size up to 200%.
 
-## Set (142 icons + 8 selected versions)
+## Set (253 icons + 9 selected versions)
 
 | Group | Icons |
 | --- | --- |
@@ -33,6 +33,7 @@ Interface icons for every YuhShi surface (Android, iOS, web, Lite). Brand assets
 | Sync status (postcard language, E7) | saved-locally, on-its-way, delivered, pending, failed, offline, synced, weak-connection, download, storage |
 | Economy | wallet, learn, studio, events, market, services |
 | General | search, settings, notifications, add, close, back, forward, check, more, share, edit, delete, filter |
+| Viewer actions (owner, 2026-12-11, from the owner's drawing) | YuhLike `rail-react` (heart with the YuhShi curl; filled solid when you've reacted, so it reads over any video), YuhComment `rail-comments`, YuhGifts `rail-gift` (pouch with a heart), YuhShare `rail-share` and `share` (you, the dot, linked to two others; mirrors), YuhSave `rail-save` (bookmark with the YuhShi notch; still saves to the phone), YuhReply `reply` (a loop with an arrowhead at each end; mirrors), Send `send`. One family: open strokes, the curl and the dot |
 | Writing bar (owner, 2026-12-11) | camera, emoji, sticker, send (`send` mirrors right to left); the voice-note button uses `audio`, photos use `photo` |
 | Stickers (owner, 2026-12-11) | 24 YuhShi stickers in the icon style, `sticker-` plus: good-morning, good-night, hello, thank-you, smile, laugh, wow, thinking, sad, sleepy, tea, food, drum, plane, globe, postcard, book, idea, sparkles, rainbow, palm-tree, mountain, rain, celebrate |
 
