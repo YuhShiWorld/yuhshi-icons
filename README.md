@@ -24,6 +24,7 @@ Every file here is made from the approved master SVGs in `svg/`. Shapes, colours
 | `print/` | Vector PDF and EPS for printers, merchandise, documents | `yuhshi-logo-light.pdf/.eps`, `yuhshi-emblem-mono.pdf` … |
 | `code/` | Ready to paste | `head.html` (web), `manifest.webmanifest` (PWA), `expo-app.json` (iOS/Android/web app) |
 | `flags/` | Country flags of the 247 countries and territories, round in the apps, all in one flag file loaded once (see `flags/README.md`) | `flags/svg/ng.svg`, `flags/src/all.ts`, `flags/src/index.ts` (`loadFlags()`, `flagSvg()`) |
+| `minerals/` | The 11 YuhViews minerals, Stone to Diamond, full colour on a 48 grid (see `minerals/README.md`) | `minerals/svg/gold.svg`, `minerals/src/index.ts` (`mineralSvg()`) |
 | `src/brand.ts` | Brand module: code names the place, the module picks the file | `forSurface("web-header", theme, width)` |
 
 ## Sizes and safe zones

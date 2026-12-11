@@ -64,6 +64,19 @@ ICONS = {
         # YuhShare: you (the solid dot) linked out to two others.
         ('dot', 6, 12, 2.6), ('c', 17.75, 5.75, 2.5), ('c', 17.75, 18.25, 2.5),
         ('s', 'M8.6 10.6C10.9 9.2 13 8 15.4 6.95'), ('s', 'M8.6 13.4C10.9 14.8 13 16 15.4 17.05')]},
+    # YuhViews and YuhDate (owner, 2026-12-11, from the owner's own drafts: "Refine this two icons accordingly and uniquely
+    # for YuhShi, and use for YuhViews and YuhDate"). Same family as YuhLike and YuhComment: open strokes, the curl, the dot.
+    'yuh-views': {'group': 'rail', 'els': [
+        # YuhViews: an almond eye, the YuhShi curl rising from its lid; the pupil is the dot, its tail rolling into a curl.
+        ('s', 'M2.5 12.4C5.7 8.2 8.8 6.3 12 6.3S18.3 8.2 21.5 12.4C18.3 16.6 15.2 18.5 12 18.5S5.7 16.6 2.5 12.4Z'),
+        ('s', 'M12.7 6.35C12.5 4.6 13.4 2.9 15.1 2.75C16.5 2.6 17.4 3.85 16.9 4.85C16.4 5.7 15.2 5.55 15.2 4.7'),
+        ('dot', 10.3, 11.6, 1.95),
+        ('s', 'M12 12.7C14 12.4 15.7 13.5 15.5 15C15.3 16.3 13.6 16.5 13.1 15.5C12.8 14.9 13.2 14.3 13.8 14.4')]},
+    'yuh-date': {'group': 'rail', 'els': [
+        # YuhDate: a date tag hanging from the YuhShi curl; inside, the day (the dot) and its time (the dash).
+        ('s', 'M9.9 7.4C7.7 8.2 6.5 10.2 6.5 12.5V18A2.5 2.5 0 0 0 9 20.5H15A2.5 2.5 0 0 0 17.5 18V12.5C17.5 10.1 16.1 7.9 13.7 7.2'),
+        ('s', 'M13.7 7.2C14.2 5.2 13.4 3 11.5 2.9C9.9 2.8 9.1 4.3 9.8 5.4C10.4 6.3 11.8 6 11.9 5'),
+        ('dot', 10.3, 14.3, 1.3), ('s', 'M13.3 14.3H15.1')]},
     'rail-save': {'group': 'rail', 'els': [
         # YuhSave: a bookmark whose notch is the YuhShi mark's two arms, the head above. Still saves to the phone.
         ('s', 'M6.25 19.75V5.5A1.75 1.75 0 0 1 8 3.75H16A1.75 1.75 0 0 1 17.75 5.5V19.75C15.7 17.8 13.8 16.4 12 15.6C10.2 16.4 8.3 17.8 6.25 19.75Z'),
