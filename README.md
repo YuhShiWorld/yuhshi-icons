@@ -23,7 +23,7 @@ Every file here is made from the approved master SVGs in `svg/`. Shapes, colours
 | `email/` | PNG logos for emails, 1x and @2x | `logo-light.png`, `logo-light@2x.png`, `emblem-dark@2x.png` … |
 | `print/` | Vector PDF and EPS for printers, merchandise, documents | `yuhshi-logo-light.pdf/.eps`, `yuhshi-emblem-mono.pdf` … |
 | `code/` | Ready to paste | `head.html` (web), `manifest.webmanifest` (PWA), `expo-app.json` (iOS/Android/web app) |
-| `flags/` | Country flags of the 195 countries, round in the apps, one module per flag (see `flags/README.md`) | `flags/svg/ng.svg`, `flags/src/index.ts` (`loadFlag()`) |
+| `flags/` | Country flags of the 247 countries and territories, round in the apps, all in one flag file loaded once (see `flags/README.md`) | `flags/svg/ng.svg`, `flags/src/all.ts`, `flags/src/index.ts` (`loadFlags()`, `flagSvg()`) |
 | `src/brand.ts` | Brand module: code names the place, the module picks the file | `forSurface("web-header", theme, width)` |
 
 ## Sizes and safe zones
