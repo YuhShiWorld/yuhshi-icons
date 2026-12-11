@@ -314,9 +314,10 @@ ICONS = {
     # Send (owner, 2026-12-11, from the owner's drawing; replaces the sideways mark of the same morning): one arm sweeps
     # to the point, the other starts in the YuhShi curl and waves under it, the head (dot) riding between.
     'send': {'group': 'compose', 'rtl': True, 'els': [
-        ('s', 'M3.75 4.25C5.4 8.6 9.5 10.1 13.7 10.8C16.3 11.2 18.5 12 20.5 13.2'), ('s', 'M15.5 15.1L20.5 13.2L16.8 17'),
-        ('s', 'M6.5 16.5C5.9 17.2 4.6 16.9 4.6 15.9C4.6 14.5 6.5 14.1 7.4 15.3C8.3 16.6 7.9 18.9 10.1 18.8C11.6 18.7 12.1 17.2 13.2 16.6'),
-        ('dot', 13.9, 19, 1.1)]},
+        # Owner's paper plane (2026-12-11, "Refine this same way for the send", then "Make it cleaner"): the plane, one
+        # fold and the YuhShi curl trailing from the fold. Name stays Send.
+        ('s', 'M3 9.75L20.5 3.75L16 17.25L11.5 13.25Z'), ('s', 'M20.5 3.75L11.5 13.25'),
+        ('s', 'M11.5 13.25C10.9 16.6 8.9 19.5 6.6 19.5C5.1 19.5 4.25 18.5 4.25 17.4C4.25 16.4 5 15.8 5.85 15.8C6.6 15.8 7.1 16.3 7.05 16.9')]},
     # ---------- YuhShi stickers (owner, 2026-12-11: our own set in the icon style, no outside service). Shown large
     # (72-96 px) in the brand colour; greetings, feelings, food, travel and learning. No hearts, likes, crowns or trophies.
     'sticker-good-morning': {'group': 'stickers', 'els': [
