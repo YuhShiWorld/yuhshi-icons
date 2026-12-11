@@ -300,7 +300,11 @@ ICONS = {
     'sticker': {'group': 'compose', 'els': [
         ('s', 'M6 3.5h12A2.5 2.5 0 0 1 20.5 6v7L13 20.5H6A2.5 2.5 0 0 1 3.5 18V6A2.5 2.5 0 0 1 6 3.5z'),
         ('s', 'M13 20.5V16a3 3 0 0 1 3-3h4.5'), ('dot', 8, 8.25, 1), ('dot', 12.5, 8.25, 1), ('s', 'M7.5 11.25a3.25 3.25 0 0 0 5.5 0')]},
-    'send': {'group': 'compose', 'rtl': True, 'els': [('s', 'M20.5 3.5L3.5 10.5l7 3 3 7z'), ('s', 'M20.5 3.5l-10 10')]},
+    # Send (owner, 2026-12-11: "make that of YuhShi unique to YuhShi", not the paper plane): the YuhShi mark's two
+    # curved arms turned on their side to point the way, carrying the head (the i-dot) out ahead of them.
+    'send': {'group': 'compose', 'rtl': True, 'els': [
+        ('s', 'M3.75 12h11.5'), ('s', 'M9.25 5c.6 3.75 2.75 6.2 6 7'), ('s', 'M9.25 19c.6-3.75 2.75-6.2 6-7'),
+        ('dot', 19.25, 12, 2)]},
     # ---------- YuhShi stickers (owner, 2026-12-11: our own set in the icon style, no outside service). Shown large
     # (72-96 px) in the brand colour; greetings, feelings, food, travel and learning. No hearts, likes, crowns or trophies.
     'sticker-good-morning': {'group': 'stickers', 'els': [
