@@ -21,7 +21,7 @@ Interface icons for every YuhShi surface (Android, iOS, web, Lite). Brand assets
 
 24 px default; 20 px in dense lists; 28–32 px for the tab bar on large text settings. Touch targets stay at least 44 × 44 regardless of icon size. Icons scale with the user's text size up to 200%.
 
-## Set (66 icons + 5 selected versions)
+## Set (142 icons + 8 selected versions)
 
 | Group | Icons |
 | --- | --- |
@@ -33,6 +33,10 @@ Interface icons for every YuhShi surface (Android, iOS, web, Lite). Brand assets
 | Sync status (postcard language, E7) | saved-locally, on-its-way, delivered, pending, failed, offline, synced, weak-connection, download, storage |
 | Economy | wallet, learn, studio, events, market, services |
 | General | search, settings, notifications, add, close, back, forward, check, more, share, edit, delete, filter |
+| Writing bar (owner, 2026-12-11) | camera, emoji, sticker, send (`send` mirrors right to left); the voice-note button uses `audio`, photos use `photo` |
+| Stickers (owner, 2026-12-11) | 24 YuhShi stickers in the icon style, `sticker-` plus: good-morning, good-night, hello, thank-you, smile, laugh, wow, thinking, sad, sleepy, tea, food, drum, plane, globe, postcard, book, idea, sparkles, rainbow, palm-tree, mountain, rain, celebrate |
+
+Stickers are drawn on the same grid and stroke, with a 16% tint for the main shape, and shown large (72–96 px) in the brand colour. They follow the same never-list: no hearts, likes, crowns or trophies.
 
 Status icons never carry meaning by colour alone: always pair them with their label ("Saved locally", "On its way", "Delivered").
 

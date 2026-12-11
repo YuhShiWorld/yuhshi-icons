@@ -23,6 +23,12 @@ for (const n of iconNames) {
 }
 expect(icons.back.mirrorInRtl && icons.forward.mirrorInRtl, 'back/forward must mirror in RTL');
 expect(!icons.search.mirrorInRtl, 'search must not mirror');
+// The docked writing bar and YuhShi's own stickers (owner, 2026-12-11).
+for (const n of ['camera', 'emoji', 'sticker', 'send'] as IconName[]) expect(icons[n]?.group === 'compose', `"${n}" belongs to the writing bar`);
+expect(icons.send.mirrorInRtl, 'send must mirror in RTL');
+const stickers = iconNames.filter((n) => n.startsWith('sticker-'));
+expect(stickers.length === 24, `expected 24 stickers, got ${stickers.length}`);
+for (const n of stickers) expect(icons[n].group === 'stickers' && icons[n].svg.includes('fill-opacity="0.16"'), `"${n}" is a sticker with its tint`);
 
 if (failures.length) {
   console.error(`${failures.length} UI icon check(s) failed:\n- ${failures.join('\n- ')}`);
