@@ -380,3 +380,7 @@ ICONS = {
         ('t', 'M3.5 20.5l4.5-11.5 7 7z'), ('s', 'M3.5 20.5l4.5-11.5 7 7z'), ('s', 'M12 8c.5-1.75 2-2.5 3.75-2M16 12.25c1-1.25 2.75-1.5 4-.5'),
         ('dot', 13.5, 3.5, 1), ('dot', 20, 7, 1), ('dot', 19.5, 16, 1), ('dot', 9.5, 4.5, 0.9)]},
 }
+
+# The larger sticker set (owner, 2026-12-11), kept in its own file.
+from stickers import STICKERS  # noqa: E402
+ICONS.update(STICKERS)

@@ -27,7 +27,7 @@ expect(!icons.search.mirrorInRtl, 'search must not mirror');
 for (const n of ['camera', 'emoji', 'sticker', 'send'] as IconName[]) expect(icons[n]?.group === 'compose', `"${n}" belongs to the writing bar`);
 expect(icons.send.mirrorInRtl, 'send must mirror in RTL');
 const stickers = iconNames.filter((n) => n.startsWith('sticker-'));
-expect(stickers.length === 24, `expected 24 stickers, got ${stickers.length}`);
+expect(stickers.length === 134, `expected 134 stickers, got ${stickers.length}`);
 for (const n of stickers) expect(icons[n].group === 'stickers' && icons[n].svg.includes('fill-opacity="0.16"'), `"${n}" is a sticker with its tint`);
 
 if (failures.length) {
