@@ -36,7 +36,7 @@ def svg(name, els, title):
 
 def title(n):
     # Names keep their own capitals (owner, 2026-12-03: YuhShi with a capital S).
-    return {'yuhshi': 'YuhShi'}.get(n, n.replace('-', ' ').capitalize())
+    return {'yuhshi': 'YuhShi', 'yuh-views': 'YuhViews', 'yuh-date': 'YuhDate'}.get(n, n.replace('-', ' ').capitalize())
 
 
 os.makedirs(f'{OUT}/svg', exist_ok=True)

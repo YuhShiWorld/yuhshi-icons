@@ -5,6 +5,7 @@
 - Every .json / .webmanifest parses.
 - UI icons: regenerating from ui/tools/icons.py reproduces ui/svg exactly.
 - UI icons: only currentColor is used (no hard-coded colours), on a 24 x 24 viewBox.
+- Minerals: regenerating from minerals/tools/minerals.py reproduces minerals/svg and minerals/src/index.ts exactly.
 """
 import filecmp, json, os, re, struct, subprocess, sys, tempfile
 import xml.dom.minidom
@@ -74,6 +75,17 @@ if os.path.isdir(ui):
             errors.append(f'ui/svg/{n}: hard-coded colour; UI icons must use currentColor only')
         if 'viewBox="0 0 24 24"' not in t:
             errors.append(f'ui/svg/{n}: must use the 24 x 24 grid')
+
+# Minerals: reproducible from source
+mn = os.path.join(ROOT, 'minerals')
+if os.path.isdir(mn):
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run([sys.executable, os.path.join(mn, 'tools', 'build.py'), tmp], check=True, capture_output=True)
+        cmp = filecmp.dircmp(os.path.join(tmp, 'svg'), os.path.join(mn, 'svg'))
+        for n in cmp.left_only + cmp.right_only + cmp.diff_files:
+            errors.append(f'minerals/svg/{n}: differs from generated output (edit minerals/tools/minerals.py, run minerals/tools/build.py)')
+        if not filecmp.cmp(os.path.join(tmp, 'src', 'index.ts'), os.path.join(mn, 'src', 'index.ts'), shallow=False):
+            errors.append('minerals/src/index.ts: differs from generated output (run minerals/tools/build.py)')
 
 print(f"Checked {counts['svg']} SVG, {counts['png']} PNG, {counts['json']} JSON files")
 if errors:
