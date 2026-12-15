@@ -1,12 +1,12 @@
-// YuhShi country flags (owner, 2026-12-08): all 247 countries and territories (owner, 2026-12-10), our own set, decorative, safe to put side by side.
+// YuhShi country flags (owner, 2026-12-08): all 248 countries and territories (owner, 2026-12-10), our own set, decorative, safe to put side by side.
 import { readFileSync, readdirSync } from 'node:fs';
 import { strict as assert } from 'node:assert';
 import { flagCodes, flagSvg, flagsReady, isFlagCode, loadFlag, loadFlags, onFlagsReady } from '../flags/src/index';
 
 const countries = JSON.parse(readFileSync('flags/countries.json', 'utf8')) as Array<{ code: string }>;
-assert.equal(countries.length, 247, 'the shared CruxOmni list: 195 countries and 52 territories');
+assert.equal(countries.length, 248, 'the shared CruxOmni list: 195 countries, Kosovo and 52 territories');
 assert.deepEqual([...flagCodes], countries.map((c) => c.code));
-assert.equal(readdirSync('flags/svg').filter((f) => f.endsWith('.svg')).length, 247);
+assert.equal(readdirSync('flags/svg').filter((f) => f.endsWith('.svg')).length, 248);
 assert.ok(isFlagCode('ng') && isFlagCode('BR') && !isFlagCode('XX'));
 
 const seen = new Map<string, string>();
@@ -23,7 +23,7 @@ for (const code of flagCodes) {
   }
   assert.ok(svg.length < 200_000, `${code} stays under 200 KB`);
 }
-// The budget grew with the set (1.4 MB for 195 → 1.8 MB for 247). All flags are one file (owner, 2026-12-11), loaded once.
+// The budget grew with the set (1.4 MB for 195 → 1.8 MB for 247; Kosovo added 2026-12-15). All flags are one file (owner, 2026-12-11), loaded once.
 assert.ok(total < 1_800_000, 'the whole set stays under 1.8 MB');
 const source = readFileSync('flags/src/all.ts', 'utf8');
 assert.ok(source.length < 1_900_000, 'the one flag file stays under 1.9 MB before compression');
@@ -31,7 +31,7 @@ assert.equal(readdirSync('flags/src').filter((f) => f.endsWith('.ts')).sort().jo
 assert.ok(!/from '\.\/all'/.test(readFileSync('flags/src/index.ts', 'utf8')), 'index.ts never imports the flag file up front');
 
 void (async () => {
-  // Nothing loaded yet: flags are not drawn from nothing, and a code outside the 247 is null straight away.
+  // Nothing loaded yet: flags are not drawn from nothing, and a code outside the 248 is null straight away.
   assert.equal(flagsReady(), false);
   assert.equal(flagSvg('NG'), undefined);
   assert.equal(flagSvg('XX'), null);
@@ -42,7 +42,7 @@ void (async () => {
   const all = await first;
   assert.equal(told, 1, 'waiting screens are told once');
   stop();
-  assert.equal(Object.keys(all).length, 247);
+  assert.equal(Object.keys(all).length, 248);
   assert.deepEqual(Object.keys(all), [...flagCodes]);
   for (const code of flagCodes) {
     assert.equal(all[code], readFileSync(`flags/svg/${code.toLowerCase()}.svg`, 'utf8').trim(), `${code} matches its SVG`);
