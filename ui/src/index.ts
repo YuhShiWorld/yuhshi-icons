@@ -322,7 +322,7 @@ export const icons: Record<IconName, IconEntry> = {
   },
   "rail-share": {
     "group": "rail",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail share\"><title>Rail share</title><circle cx=\"6\" cy=\"12\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17.75\" cy=\"5.75\" r=\"2.5\"/><circle cx=\"17.75\" cy=\"18.25\" r=\"2.5\"/><path d=\"M8.6 10.6C10.9 9.2 13 8 15.4 6.95\"/><path d=\"M8.6 13.4C10.9 14.8 13 16 15.4 17.05\"/></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Rail share\"><title>Rail share</title><path d=\"M16.3 6.5C14 7.4 12.8 9.4 10.4 9.6A4.6 4.6 0 1 0 10.4 14.4C12.8 14.6 14 16.6 16.3 17.5\"/><path d=\"M7.9 13.85C7 14.6 5.2 14.2 4.9 12.4C4.7 10.9 6 10 7.1 10.5C7.9 10.9 7.9 12 7.1 12.2\"/><circle cx=\"18.6\" cy=\"5.75\" r=\"2.35\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18.6\" cy=\"18.25\" r=\"2.35\" fill=\"currentColor\" stroke=\"none\"/></svg>",
     "mirrorInRtl": true
   },
   "yuh-views": {
@@ -638,7 +638,7 @@ export const icons: Record<IconName, IconEntry> = {
   },
   "share": {
     "group": "ui",
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Share\"><title>Share</title><circle cx=\"6\" cy=\"12\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17.75\" cy=\"5.75\" r=\"2.5\"/><circle cx=\"17.75\" cy=\"18.25\" r=\"2.5\"/><path d=\"M8.6 10.6C10.9 9.2 13 8 15.4 6.95\"/><path d=\"M8.6 13.4C10.9 14.8 13 16 15.4 17.05\"/></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\" aria-label=\"Share\"><title>Share</title><path d=\"M16.3 6.5C14 7.4 12.8 9.4 10.4 9.6A4.6 4.6 0 1 0 10.4 14.4C12.8 14.6 14 16.6 16.3 17.5\"/><path d=\"M7.9 13.85C7 14.6 5.2 14.2 4.9 12.4C4.7 10.9 6 10 7.1 10.5C7.9 10.9 7.9 12 7.1 12.2\"/><circle cx=\"18.6\" cy=\"5.75\" r=\"2.35\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"18.6\" cy=\"18.25\" r=\"2.35\" fill=\"currentColor\" stroke=\"none\"/></svg>",
     "mirrorInRtl": true
   },
   "edit": {

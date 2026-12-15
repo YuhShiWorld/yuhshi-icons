@@ -61,9 +61,11 @@ ICONS = {
         ('s', 'M14.4 8.3C15.7 6.9 15.5 4.3 13.4 3.6C11.5 3 9.8 4.4 10.1 6C10.4 7.2 11.9 7.4 12.4 6.4'),
         ('s', 'M12 17.4L10.2 15.6A1.25 1.25 0 0 1 12 13.9A1.25 1.25 0 0 1 13.8 15.6Z')]},
     'rail-share': {'group': 'rail', 'rtl': True, 'els': [
-        # YuhShare: you (the solid dot) linked out to two others.
-        ('dot', 6, 12, 2.6), ('c', 17.75, 5.75, 2.5), ('c', 17.75, 18.25, 2.5),
-        ('s', 'M8.6 10.6C10.9 9.2 13 8 15.4 6.95'), ('s', 'M8.6 13.4C10.9 14.8 13 16 15.4 17.05')]},
+        # YuhShare, from the owner's own draft (2026-12-11: "Do same for this and use for YuhShare"): you are the YuhShi
+        # swirl on the left, one line looping round it and out to two people, the two solid dots.
+        ('s', 'M16.3 6.5C14 7.4 12.8 9.4 10.4 9.6A4.6 4.6 0 1 0 10.4 14.4C12.8 14.6 14 16.6 16.3 17.5'),
+        ('s', 'M7.9 13.85C7 14.6 5.2 14.2 4.9 12.4C4.7 10.9 6 10 7.1 10.5C7.9 10.9 7.9 12 7.1 12.2'),
+        ('dot', 18.6, 5.75, 2.35), ('dot', 18.6, 18.25, 2.35)]},
     # YuhViews and YuhDate (owner, 2026-12-11, from the owner's own drafts: "Refine this two icons accordingly and uniquely
     # for YuhShi, and use for YuhViews and YuhDate"). Same family as YuhLike and YuhComment: open strokes, the curl, the dot.
     'yuh-views': {'group': 'rail', 'els': [
@@ -238,8 +240,9 @@ ICONS = {
     'more': {'group': 'ui', 'els': [('dot', 5.5, 12, 1.6), ('dot', 12, 12, 1.6), ('dot', 18.5, 12, 1.6)]},
     # Share anywhere it is offered is YuhShare (owner, 2026-12-11): the same drawing as the rail's.
     'share': {'group': 'ui', 'rtl': True, 'els': [
-        ('dot', 6, 12, 2.6), ('c', 17.75, 5.75, 2.5), ('c', 17.75, 18.25, 2.5),
-        ('s', 'M8.6 10.6C10.9 9.2 13 8 15.4 6.95'), ('s', 'M8.6 13.4C10.9 14.8 13 16 15.4 17.05')]},
+        ('s', 'M16.3 6.5C14 7.4 12.8 9.4 10.4 9.6A4.6 4.6 0 1 0 10.4 14.4C12.8 14.6 14 16.6 16.3 17.5'),
+        ('s', 'M7.9 13.85C7 14.6 5.2 14.2 4.9 12.4C4.7 10.9 6 10 7.1 10.5C7.9 10.9 7.9 12 7.1 12.2'),
+        ('dot', 18.6, 5.75, 2.35), ('dot', 18.6, 18.25, 2.35)]},
     'edit': {'group': 'ui', 'els': [('s', 'M14.5 5.5l4 4L9 19H5v-4z'), ('s', 'M13 20h7')]},
     'delete': {'group': 'ui', 'els': [
         ('s', 'M4.5 7h15M9.5 7V4.5h5V7'),
