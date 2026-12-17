@@ -452,3 +452,174 @@ STICKERS.update({
         *both('M12 2.5c3 2.5 4.5 6 4.5 10v4h-9v-4c0-4 1.5-7.5 4.5-10z'), ('c', 12, 10, 1.75),
         ('s', 'M7.5 12.5l-3 3v3l3-1.5M16.5 12.5l3 3v3l-3-1.5'), ('f', 'M10 18h4c0 2-1 3.5-2 4-1-.5-2-2-2-4z')]},
 })
+
+
+# ---------- More families (owner, 2026-12-17: "Build all emojies families, sticker families, GIF families all in full
+# anything personalized for YuhShi and general goes in too"). YuhShi moments, animals, weather, sport, music, study,
+# seasons and holidays, and quick answers. Same style, same rules (no hearts, likes, crowns, trophies, flames, medals).
+CHECK = 'M7.5 12.25l3 3 6-6.5'
+GLOBE = [('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('s', 'M3.5 12h17'), ('s', 'M12 3.5c2.5 2.5 3.5 5.5 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.5-3.5-8.5s1-6 3.5-8.5z')]
+
+STICKERS.update({
+    # ---------- YuhShi moments ----------
+    'sticker-passport-stamp': {'group': 'stickers', 'els': [
+        ('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('c', 12, 12, 6), ('f', star(12, 12, 3, 0.5)),
+        ('dot', 12, 4.75, 0.6), ('dot', 12, 19.25, 0.6), ('dot', 4.75, 12, 0.6), ('dot', 19.25, 12, 0.6)]},
+    'sticker-keep-up': {'group': 'stickers', 'els': [
+        *person(8, 7, 2.25, 3.75), ('s', 'M14 8.5h6M17 5.5l3 3-3 3'), ('s', 'M14 15.5h4.5')]},
+    'sticker-yuhhop': {'group': 'stickers', 'els': [
+        ('t', circle(6.5, 12, 3.5)), ('c', 6.5, 12, 3.5), ('t', circle(17.5, 12, 3.5)), ('c', 17.5, 12, 3.5),
+        ('s', 'M10.5 9.5c1-1.25 2-1.25 3 0M10.5 14.5c1 1.25 2 1.25 3 0'), ('s', 'M5 4.5c1-1 2-1 3 0M16 19.5c1 1 2 1 3 0')]},
+    'sticker-new-friend': {'group': 'stickers', 'els': [
+        *both('M3.5 5h10v7h-6l-3 2.5V12h-1z'), *both('M20.5 10h-6v7h5l2.5 2.5V17h-1.5z'), ('dot', 7, 8.5, 0.8), ('dot', 10, 8.5, 0.8), ('dot', 17.5, 13.5, 0.8)]},
+    'sticker-world-hello': {'group': 'stickers', 'els': [*GLOBE, ('s', 'M19.5 3a4 4 0 0 1 1.5 2.5M17.5 1.75a6.5 6.5 0 0 1 1 .5')]},
+    'sticker-fusion-spark': {'group': 'stickers', 'els': [
+        *both('M12 2.5c.75 4.75 2.75 6.75 7.5 7.5-4.75.75-6.75 2.75-7.5 7.5-.75-4.75-2.75-6.75-7.5-7.5 4.75-.75 6.75-2.75 7.5-7.5z'),
+        ('f', star(18.5, 18.5, 2, 0.5, 4)), ('dot', 5, 18.5, 1)]},
+    'sticker-yuhshi-day': {'group': 'stickers', 'els': [
+        *both('M4.5 6h15v14h-15z'), ('s', 'M4.5 10h15M8 4v4M16 4v4'), ('c', 12, 15, 2.25), rays(12, 15, 3.25, 4.25, 8)]},
+    'sticker-language-swap': {'group': 'stickers', 'els': [
+        *both('M3 5h9v7H3z'), *both('M12 12h9v7h-9z'), ('s', 'M5.5 10l2-3.5 2 3.5M6.25 9h2.5'), ('s', 'M14.5 14h4M16.5 14v3.5'),
+        ('s', 'M15 5h3a2 2 0 0 1 2 2v2M18.5 7.75L20 9.5l1.5-1.75')]},
+    'sticker-boarding-pass': {'group': 'stickers', 'els': [
+        *both('M3 7h18v10H3z'), ('s', 'M15.5 7v10'), ('s', 'M5.5 13l3.5-3 2.5 1-4.5 3.25z'), ('s', 'M17.5 10h2M17.5 13h2')]},
+    'sticker-culture-share': {'group': 'stickers', 'els': [
+        *both('M8.5 6.5h7v6h-7z'), ('s', 'M8.5 9h7M12 6.5v6'), ('s', 'M2.5 16l4.5-1.5h3.5l3 1.5M21.5 16L17 14.5h-3.5'), ('s', 'M2.5 19.5l5 .5 4.5-1.5 4.5 1.5 5-.5')]},
+    'sticker-orbit': {'group': 'stickers', 'els': [
+        ('t', circle(12, 12, 4.5)), ('c', 12, 12, 4.5), ('s', 'M3 15c-1.5-3 4-6.5 9-7.5s10.5-1 9 2.5-6.5 5.5-11 6.5-5.5.5-7-1.5z'), ('dot', 19.5, 7, 1.1)]},
+
+    # ---------- Animals ----------
+    'sticker-lion': {'group': 'stickers', 'els': [
+        *both(blob(ngon(12, 12, 9.25, 12))), ('t', circle(12, 12.5, 5.5)), ('c', 12, 12.5, 5.5), ('dot', 10, 11.5, 0.9), ('dot', 14, 11.5, 0.9),
+        ('s', 'M11 14.5h2l-1 1.25zM12 15.75v1')]},
+    'sticker-elephant': {'group': 'stickers', 'els': [
+        *both('M3.5 14.5c0-4 3-7 7.5-7h3.5a5.5 5.5 0 0 1 5.5 5.5v3c0 1.5-.75 2.5-1.5 3V20.5h-2.5v-2h-6v2H7.5v-2.25c-2.25-.75-4-2-4-3.75z'),
+        *both('M12.5 8.5a3.5 4 0 0 1 0 7'), ('s', 'M19.5 12.5c1.5 1 1.5 4 .5 5.5-.5.75-1.5.75-1.5 0'), ('dot', 17, 11, 0.85)]},
+    'sticker-giraffe': {'group': 'stickers', 'els': [
+        *both('M7 21v-6.5a3 3 0 0 1 3-3h1.5V6l1.5-2.5h3l1.5 2-2.5 1.5-1 .5v8.5a3 3 0 0 1-1 2.25V21'), ('s', 'M13.5 3.5V2M15.5 3.5V2'), ('dot', 15, 5, 0.8),
+        ('dot', 13.25, 10, 0.85), ('dot', 10.5, 14.5, 0.85), ('dot', 13.5, 16, 0.85), ('s', 'M7 21h2.5M12 21h2.5')]},
+    'sticker-turtle': {'group': 'stickers', 'els': [
+        *both('M4.5 15a7.5 6 0 0 1 15 0z'), ('s', 'M8 15v-3.5l4-2.5 4 2.5V15'), ('s', 'M19.5 13.5h1.5a1.5 1.5 0 0 1 0 3h-1.5'),
+        ('s', 'M6 15v3M10 15v3M14 15v3M18 15v3')]},
+    'sticker-rabbit': {'group': 'stickers', 'els': [
+        *both('M9.5 10.5C8.5 6 8.5 3 10 3s1.75 3.5 1.75 7M14.5 10.5C15.5 6 15.5 3 14 3s-1.75 3.5-1.75 7'), ('t', circle(12, 15, 5.5)), ('c', 12, 15, 5.5),
+        ('dot', 10, 14.25, 0.85), ('dot', 14, 14.25, 0.85), ('s', 'M11 16.75h2')]},
+    'sticker-bee': {'group': 'stickers', 'els': [
+        *both('M6.5 14a5.5 4 0 1 0 11 0a5.5 4 0 1 0-11 0z'), ('s', 'M10 10.25v7.5M13.5 10.25v7.5'), ('t', 'M9 10.5c-2-4 1-6.5 3-4.5M15 10.5c2-4-1-6.5-3-4.5'),
+        ('s', 'M9 10.5c-2-4 1-6.5 3-4.5M15 10.5c2-4-1-6.5-3-4.5'), ('s', 'M17.5 14h2.5'), ('dot', 7.75, 13.25, 0.8)]},
+    'sticker-owl': {'group': 'stickers', 'els': [
+        *both('M5.5 9l1.5-4.5L10 7h4l3-2.5L18.5 9v6a6.5 6.5 0 0 1-13 0z'), ('c', 9.5, 11, 2), ('c', 14.5, 11, 2), ('dot', 9.5, 11, 0.8), ('dot', 14.5, 11, 0.8),
+        ('s', 'M11.25 14l.75 1 .75-1')]},
+    'sticker-monkey': {'group': 'stickers', 'els': [
+        ('t', circle(4.5, 11, 2.25)), ('c', 4.5, 11, 2.25), ('t', circle(19.5, 11, 2.25)), ('c', 19.5, 11, 2.25), *both(blob([(6.5, 5), (17.5, 5), (18.5, 15), (12, 20.5), (5.5, 15)])),
+        ('dot', 9.75, 10.5, 0.85), ('dot', 14.25, 10.5, 0.85), ('s', 'M9 15a3.5 3.5 0 0 0 6 0')]},
+    'sticker-parrot': {'group': 'stickers', 'els': [
+        *both('M9 20.5c-2-3-2-8 1-11.5 1.5-1.75 1.5-4.5 4.5-5.5 2.5-.5 4 1 4 3l-2.5 1.5c-.5 4-2 7-2 12.5z'), ('s', 'M18.5 6.5c.5 1.5-.5 2.5-2 2'),
+        ('dot', 15.5, 5.75, 0.85), ('s', 'M9.5 21.5L7 22M13.5 20.5V22')]},
+    'sticker-penguin': {'group': 'stickers', 'els': [
+        *both('M12 3c3.5 0 5 3 5 7v6c0 3-2 5-5 5s-5-2-5-5v-6c0-4 1.5-7 5-7z'), ('s', 'M9.5 10.5c-.5 3-.5 6 .5 8.5M14.5 10.5c.5 3 .5 6-.5 8.5'),
+        ('dot', 10.5, 7.5, 0.8), ('dot', 13.5, 7.5, 0.8), ('s', 'M11.25 9.25h1.5l-.75 1z'), ('s', 'M9 21h2M13 21h2')]},
+    'sticker-frog': {'group': 'stickers', 'els': [
+        ('t', circle(8, 7.5, 2.5)), ('c', 8, 7.5, 2.5), ('t', circle(16, 7.5, 2.5)), ('c', 16, 7.5, 2.5), ('dot', 8, 7.5, 0.9), ('dot', 16, 7.5, 0.9),
+        *both('M4 15c0-4 3.5-6 8-6s8 2 8 6-3.5 5.5-8 5.5S4 19 4 15z'), ('s', 'M8 15.5a4.5 3 0 0 0 8 0')]},
+
+    # ---------- Weather ----------
+    'sticker-windy': {'group': 'stickers', 'els': [
+        ('t', circle(14, 6.5, 2.5)), ('t', circle(15.5, 15.5, 2.5)), ('s', 'M3 9h11a2.5 2.5 0 1 0-2.5-2.5'), ('s', 'M3 13h15a2.5 2.5 0 1 1-2.5 2.5'), ('s', 'M3 17h7')]},
+    'sticker-hot': {'group': 'stickers', 'els': [
+        *both('M10 4.5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0z'), ('f', circle(12, 17, 2.25)), ('s', 'M12 15V7'), ('s', 'M17.5 5h3M17.5 8.5h2.5M17.5 12h3')]},
+    'sticker-cold': {'group': 'stickers', 'els': [
+        *both('M10 4.5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0z'), ('f', circle(12, 17, 2.25)), ('s', 'M12 15v-1.5'), ('s', 'M18.5 4v6M15.75 5.5l5.5 3M15.75 8.5l5.5-3')]},
+    'sticker-sun-cloud': {'group': 'stickers', 'els': [
+        ('t', circle(9, 8.5, 3.5)), ('c', 9, 8.5, 3.5), rays(9, 8.5, 5, 6.5, 6, -math.pi / 2), *both(CLOUD.format(b=20).replace('M7.5 20', 'M8.5 20'))]},
+    'sticker-foggy': {'group': 'stickers', 'els': [*both(CLOUD.format(b=13)), ('s', 'M4 16h16M6 19h12M8 22h8')]},
+    'sticker-moon-stars': {'group': 'stickers', 'els': [
+        *both('M14 3.5A8.5 8.5 0 1 0 20.5 15 7 7 0 0 1 14 3.5z'), ('f', star(19, 5, 2, 0.5, 4)), ('f', star(21, 10.5, 1.25, 0.5, 4))]},
+
+    # ---------- Sport ----------
+    'sticker-tennis': {'group': 'stickers', 'els': [
+        ('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('s', 'M5.5 6.5c3 3 3 8 0 11M18.5 6.5c-3 3-3 8 0 11')]},
+    'sticker-volleyball': {'group': 'stickers', 'els': [
+        ('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('s', 'M12 3.5v8.5l7.5 4M12 12l-7.5 4M8 4.5c2 3 6 5 12 4.5M4 9.5c3 1 5 5 5 10')]},
+    'sticker-boxing': {'group': 'stickers', 'els': [
+        *both('M7 9a5 5 0 0 1 5-5h1.5a5 5 0 0 1 5 5v3.5a4 4 0 0 1-2.5 3.75V17H9v-.75A4 4 0 0 1 6.5 12.5V11z'), ('s', 'M9 17h7v3.5H9z'), ('s', 'M10 10.5h5')]},
+    'sticker-yoga': {'group': 'stickers', 'els': [
+        ('t', circle(12, 4.75, 2)), ('c', 12, 4.75, 2), ('s', 'M12 7.5v6.5'), ('s', 'M5 8.5l7 2.5 7-2.5'), ('s', 'M5 19.5l7-5.5 7 5.5'), ('s', 'M3.5 20.5h17')]},
+    'sticker-whistle': {'group': 'stickers', 'els': [
+        *both('M4 11h10.5l3.5-2.5h2.5v4l-4 1.5v1A5 5 0 1 1 4 11z'), ('c', 9, 15, 1.5), ('s', 'M7 7.5V5M10.5 7.5l1-2')]},
+    'sticker-skateboard': {'group': 'stickers', 'els': [
+        *both('M3 12h18a1.5 1.5 0 0 1 0 1.5l-1 .5H4l-1-.5a1.5 1.5 0 0 1 0-1.5z'), ('c', 7, 17, 1.75), ('c', 17, 17, 1.75), ('s', 'M7 14v1.25M17 14v1.25')]},
+    'sticker-weights': {'group': 'stickers', 'els': [
+        ('s', 'M7 12h10'), *both('M4 7.5h3v9H4z'), *both('M17 7.5h3v9h-3z'), ('s', 'M2 10v4M22 10v4')]},
+    'sticker-table-tennis': {'group': 'stickers', 'els': [
+        *both(circle(10, 10, 6)), ('s', 'M14.25 14.25l4.25 4.25'), ('s', 'M17 17l-1.5 1.5 3 3 1.5-1.5z'), ('t', circle(19, 6, 1.75)), ('c', 19, 6, 1.75)]},
+
+    # ---------- Music ----------
+    'sticker-microphone': {'group': 'stickers', 'els': [
+        *both('M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0z'), ('s', 'M6 11a6 6 0 0 0 12 0M12 17v3.5M8.5 20.5h7')]},
+    'sticker-piano': {'group': 'stickers', 'els': [
+        *both('M3 6h18v12H3z'), ('s', 'M7.5 12v6M12 12v6M16.5 12v6'), ('f', 'M6.5 6h2v6h-2zM11 6h2v6h-2zM15.5 6h2v6h-2z')]},
+    'sticker-speaker': {'group': 'stickers', 'els': [
+        *both('M6 3h12v18H6z'), ('c', 12, 15, 3), ('dot', 12, 15, 1), ('c', 12, 7.5, 1.5)]},
+    'sticker-vinyl': {'group': 'stickers', 'els': [
+        ('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('c', 12, 12, 3), ('dot', 12, 12, 0.9), ('s', 'M6.5 9a6 6 0 0 1 2.5-2.75M17.5 15a6 6 0 0 1-2.5 2.75')]},
+    'sticker-radio': {'group': 'stickers', 'els': [
+        *both('M3.5 9h17v11h-17z'), ('s', 'M6.5 9l11-5'), ('c', 8.5, 14.5, 2.75), ('s', 'M14 12.5h4M14 15h4M14 17.5h2.5')]},
+    'sticker-notes': {'group': 'stickers', 'els': [
+        ('s', 'M9 17V6l10-2v11'), ('t', circle(6.75, 17, 2.25)), ('c', 6.75, 17, 2.25), ('t', circle(16.75, 15, 2.25)), ('c', 16.75, 15, 2.25), ('s', 'M9 9l10-2')]},
+    'sticker-trumpet': {'group': 'stickers', 'els': [
+        ('s', 'M3 12h11'), *both('M14 12l5-4.5v9z'), ('s', 'M6 12V9M8.5 12V9M11 12V9'), ('s', 'M4.5 12v3.5h8V12')]},
+
+    # ---------- Study ----------
+    'sticker-calculator': {'group': 'stickers', 'els': [
+        *both('M6 3h12v18H6z'), ('s', 'M8.5 5.5h7v3.5h-7z'), ('dot', 9, 12.5, 0.9), ('dot', 12, 12.5, 0.9), ('dot', 15, 12.5, 0.9), ('dot', 9, 15.5, 0.9), ('dot', 12, 15.5, 0.9),
+        ('dot', 9, 18.5, 0.9), ('dot', 12, 18.5, 0.9), ('s', 'M15 15v4')]},
+    'sticker-desk-globe': {'group': 'stickers', 'els': [
+        ('t', circle(11, 10, 6)), ('c', 11, 10, 6), ('s', 'M5 10h12M11 4c1.75 1.75 2.5 3.75 2.5 6s-.75 4.25-2.5 6'), ('s', 'M17.5 4.5a8 8 0 0 1-2 12.5'), ('s', 'M11 17v3M7.5 20.5h7')]},
+    'sticker-exam': {'group': 'stickers', 'els': [
+        *both('M5.5 3h10l3 3v15h-13z'), ('s', 'M15.5 3v3h3'), ('s', 'M8 11l1.25 1.25L11.5 10M8 16l1.25 1.25L11.5 15'), ('s', 'M13 11.5h3M13 16.5h3')]},
+    'sticker-microscope': {'group': 'stickers', 'els': [
+        *both('M9 3.5l3-1.5 3.5 6.5-3 1.5z'), ('s', 'M12 9.5l1.25 2.5'), ('s', 'M14 7.5a5.5 5.5 0 0 1 1 9.5'), ('s', 'M5 21h14M8 18h8'), ('s', 'M9 21v-3')]},
+    'sticker-notebook': {'group': 'stickers', 'els': [
+        *both('M6 3h12v18H6z'), ('s', 'M4 7h3M4 12h3M4 17h3'), ('s', 'M10 8h5M10 11.5h5M10 15h3')]},
+    'sticker-ruler': {'group': 'stickers', 'els': [
+        *both(P(place([(-9, -3), (9, -3), (9, 3), (-9, 3)], 12, 12, -45))),
+        ('s', ''.join(f'M{x:.2f} {y:.2f}L{x + 1.6:.2f} {y + 1.6:.2f}' for x, y in place([(-6, -3), (-3, -3), (0, -3), (3, -3), (6, -3)], 12, 12, -45)))]},
+
+    # ---------- Seasons and holidays ----------
+    'sticker-sky-lights': {'group': 'stickers', 'els': [
+        ('t', circle(9, 9, 5.5)), ('t', circle(17.5, 15.5, 4)), rays(9, 9, 2, 5.5, 8), ('dot', 9, 9, 1), rays(17.5, 15.5, 1.5, 4, 8, 0.4), ('dot', 17.5, 15.5, 0.8), ('s', 'M6 21l2.5-6')]},
+    'sticker-snowman': {'group': 'stickers', 'els': [
+        ('t', circle(12, 7, 3.5)), ('c', 12, 7, 3.5), ('t', circle(12, 16, 5)), ('c', 12, 16, 5), ('dot', 10.75, 6.25, 0.8), ('dot', 13.25, 6.25, 0.8),
+        ('s', 'M12 7.75l2 .75-2 .25'), ('dot', 12, 14.5, 0.8), ('dot', 12, 17.5, 0.8), ('s', 'M7 12.5l-3.5-2M17 12.5l3.5-2')]},
+    'sticker-pumpkin': {'group': 'stickers', 'els': [
+        *both('M12 7.5c-5 0-8.5 2.5-8.5 6.5s3.5 6.5 8.5 6.5 8.5-2.5 8.5-6.5-3.5-6.5-8.5-6.5z'), ('s', 'M12 7.5c-2.5 2-2.5 11 0 13M12 7.5c2.5 2 2.5 11 0 13'), ('s', 'M12 7.5c0-2 .75-3.5 2.5-4')]},
+    'sticker-sunflower': {'group': 'stickers', 'els': [
+        *both(blob(ngon(12, 9, 6.5, 10))), ('f', circle(12, 9, 3)), ('s', 'M12 15.5v6'), ('s', 'M12 19c-2-2-4-2-5.5-1.5 1.5 1.5 3.5 2 5.5 1.5z')]},
+    'sticker-autumn-leaf': {'group': 'stickers', 'els': [
+        *both('M12 2.5l1.75 3.5 3.25-1-.5 3.75 3.5 1-2.5 3 2 2.75-4.25.5.75 3.5L12 17.5 8 19.5l.75-3.5-4.25-.5 2-2.75-2.5-3 3.5-1L7 5l3.25 1z'), ('s', 'M12 6.5v15.5')]},
+    'sticker-blossom': {'group': 'stickers', 'els': [
+        *[('t', circle(12 + 4 * math.cos(a), 12 + 4 * math.sin(a), 3.25)) for a in [-math.pi / 2 + k * 2 * math.pi / 5 for k in range(5)]],
+        *[('c', round(12 + 4 * math.cos(a), 2), round(12 + 4 * math.sin(a), 2), 3.25) for a in [-math.pi / 2 + k * 2 * math.pi / 5 for k in range(5)]],
+        ('f', circle(12, 12, 1.75))]},
+    'sticker-beach': {'group': 'stickers', 'els': [
+        *both('M4 11a8 6 0 0 1 16 0z'), ('s', 'M12 5v15M8 11a4 6 0 0 1 4-6 4 6 0 0 1 4 6'), ('s', WAVES(20))]},
+    'sticker-bunting': {'group': 'stickers', 'els': [
+        ('s', 'M2 5c6.5 3.5 13.5 3.5 20 0'), *both('M4.5 6.25l2 5.5 2-4.5z'), *both('M10 7.5l2 5.5 2-5.5z'), *both('M15.5 7.25l2 4.5 2-5.5z'), ('s', 'M3 15.5c6 3 12 3 18 0')]},
+
+    # ---------- Quick answers ----------
+    'sticker-yes': {'group': 'stickers', 'els': [('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('s', CHECK)]},
+    'sticker-no': {'group': 'stickers', 'els': [('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('s', 'M8.75 8.75l6.5 6.5M15.25 8.75l-6.5 6.5')]},
+    'sticker-maybe': {'group': 'stickers', 'els': [
+        ('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('s', 'M9.5 9.5a2.5 2.5 0 1 1 3.5 2.25c-.75.4-1 1-1 1.75v.5'), ('dot', 12, 16.75, 1)]},
+    'sticker-wait': {'group': 'stickers', 'els': [
+        ('t', 'M7 12V6.75a1.25 1.25 0 0 1 2.5 0V11V4.75a1.25 1.25 0 0 1 2.5 0V11V5.75a1.25 1.25 0 0 1 2.5 0V12V8.25a1.25 1.25 0 0 1 2.5 0V15a6 6 0 0 1-6 6h-.5A5 5 0 0 1 7 16z'),
+        ('s', 'M7 12V6.75a1.25 1.25 0 0 1 2.5 0V11M9.5 11V4.75a1.25 1.25 0 0 1 2.5 0V11M12 11V5.75a1.25 1.25 0 0 1 2.5 0V12'),
+        ('s', 'M14.5 12V8.25a1.25 1.25 0 0 1 2.5 0V15a6 6 0 0 1-6 6h-.5A5 5 0 0 1 7 16v-4')]},
+    'sticker-done': {'group': 'stickers', 'els': [('t', circle(12, 12, 8.5)), ('c', 12, 12, 8.5), ('s', 'M6 12.5l2.5 2.5 5-5.5M11 14.5l.5.5 5-5.5')]},
+    'sticker-later': {'group': 'stickers', 'els': [
+        ('t', circle(11, 13, 7.5)), ('c', 11, 13, 7.5), ('s', 'M11 9v4l2.5 1.5'), ('s', 'M17 3.5h4v4M21 3.5l-3.5 3.5')]},
+    'sticker-back-soon': {'group': 'stickers', 'els': [
+        *both('M5 6h14v12H5z'), ('s', 'M15.5 10H9.5l2-2M9.5 10l2 2'), ('s', 'M8.5 14.5h7')]},
+    'sticker-shh': {'group': 'stickers', 'els': face(*EYES, ('s', 'M9 15.25h6'), ('s', 'M12 11.5v6.75'), ('c', 12, 19.5, 1.25))},
+})
