@@ -33,7 +33,8 @@ for (const n of ['reply', 'share', 'rail-share', 'send'] as IconName[]) expect(i
 expect(icons.reply.svg !== icons.undo.svg, 'YuhReply must not look like Undo');
 expect(icons.share.svg.replace(/<title>.*?<\/title>|aria-label="[^"]*"/g, '') === icons['rail-share'].svg.replace(/<title>.*?<\/title>|aria-label="[^"]*"/g, ''), 'Share and the rail share are the same YuhShare drawing');
 const stickers = iconNames.filter((n) => n.startsWith('sticker-'));
-expect(stickers.length === 134, `expected 134 stickers, got ${stickers.length}`);
+// 134 (2026-12-11) and 65 more in eight families (6 of the drawings they use already existed) (owner, 2026-12-17: "Build all ... sticker families ... in full").
+expect(stickers.length === 199, `expected 199 stickers, got ${stickers.length}`);
 for (const n of stickers) expect(icons[n].group === 'stickers' && icons[n].svg.includes('fill-opacity="0.16"'), `"${n}" is a sticker with its tint`);
 
 if (failures.length) {
