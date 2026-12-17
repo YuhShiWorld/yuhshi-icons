@@ -264,6 +264,13 @@ ICONS = {
     'picture-in-picture': {'group': 'playback', 'els': [
         ('s', 'M5 5.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z'),
         ('s', 'M13 11.5h5v4h-5z')]},
+    # Full screen (owner, 2026-12-17: wide videos turn on their side in full screen): four corners out, and in to leave.
+    'full-screen': {'group': 'playback', 'els': [
+        ('s', 'M4 9V5.5A1.5 1.5 0 0 1 5.5 4H9'), ('s', 'M15 4h3.5A1.5 1.5 0 0 1 20 5.5V9'),
+        ('s', 'M20 15v3.5a1.5 1.5 0 0 1-1.5 1.5H15'), ('s', 'M9 20H5.5A1.5 1.5 0 0 1 4 18.5V15')]},
+    'full-screen-leave': {'group': 'playback', 'els': [
+        ('s', 'M9 4v3.5A1.5 1.5 0 0 1 7.5 9H4'), ('s', 'M15 4v3.5A1.5 1.5 0 0 0 16.5 9H20'),
+        ('s', 'M20 15h-3.5a1.5 1.5 0 0 0-1.5 1.5V20'), ('s', 'M4 15h3.5A1.5 1.5 0 0 1 9 16.5V20')]},
     'skip-back': {'group': 'playback', 'els': [
         ('s', 'M6.2 8A7 7 0 1 1 5 12'), ('s', 'M5.5 4.5V8.5h4')]},
     'skip-forward': {'group': 'playback', 'els': [
