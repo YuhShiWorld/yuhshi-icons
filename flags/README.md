@@ -2,7 +2,7 @@
 
 The flags of all 248 countries and territories of the shared CruxOmni list (owner, 2026-12-10: every place listed even before it is built; 195 countries and 52 territories), square, shown round in the apps (owner, 2026-12-08: YuhShi's own flag set, never emoji flags, which look different on every phone and show as letters on Windows).
 
-- **Source:** [flag-icons](https://github.com/lipis/flag-icons) 7.8.0, MIT licence (`source/LICENSE`). The square versions are in `source/1x1/`.
+- **Source:** [flag-icons](https://github.com/lipis/flag-icons) 7.9.0, MIT licence (`source/LICENSE`). The square versions are in `source/1x1/`.
 - **Built files (generated, never edited by hand):** `svg/<code>.svg`, every flag in the one flag file `src/all.ts`, and `src/index.ts` with `flagCodes`, `isFlagCode()`, `loadFlags()`, `flagSvg()`, `onFlagsReady()` and `loadFlag()`. Run `python3 flags/tools/build.py` from the repo root, then `python3 flags/tools/preview.py flags/preview.png`.
 - **Kept current:** the flag-icons version is in `source/VERSION`; Renovate opens a pull request when a new one comes out, and `bash flags/tools/refresh.sh` fetches it, rebuilds every flag and the preview (owner, 2026-12-08).
 - **Decorative:** each flag is `aria-hidden`; the country's name is always written beside it.
