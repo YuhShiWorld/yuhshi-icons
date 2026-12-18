@@ -232,6 +232,13 @@ ICONS = {
 
     # ---------- General UI ----------
     'search': {'group': 'ui', 'els': [('c', 11, 11, 6.5), ('s', 'M16 16l4.5 4.5')]},
+    # More like this (owner, 2026-12-18: the Similar line under a video): videos stacked one behind another, the front
+    # one playing. Never a search glass, so the line isn't taken for a search box.
+    'similar': {'group': 'ui', 'els': [
+        ('s', 'M6 8.75h7.5a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8.25a2 2 0 0 1 2-2z'),
+        ('s', 'M7.25 5.75h8.5a2.75 2.75 0 0 1 2.75 2.75V17'),
+        ('s', 'M10.25 2.75h7.5a3.75 3.75 0 0 1 3.75 3.75V14'),
+        ('s', 'M8.5 12.75v4l3.25-2z')]},
     'settings': {'group': 'ui', 'els': [
         ('s', 'M4 7h9M17 7h3M4 17h3M11 17h9'), ('c', 15, 7, 2), ('c', 9, 17, 2)]},
     'notifications': {'group': 'ui', 'els': [
