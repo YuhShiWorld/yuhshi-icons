@@ -439,3 +439,7 @@ ICONS = {
 # The larger sticker set (owner, 2026-12-11), kept in its own file.
 from stickers import STICKERS  # noqa: E402
 ICONS.update(STICKERS)
+
+# One icon for every Yuh name that had none, and the ways to pay (yuh.py).
+from yuh import PAY, RTL, YUH  # noqa: E402
+ICONS.update({n: {'group': g, 'els': els, **({'rtl': True} if n in RTL else {})} for g, part in (('yuh', YUH), ('pay', PAY)) for n, els in part.items()})
