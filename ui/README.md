@@ -21,7 +21,7 @@ Interface icons for every YuhShi surface (Android, iOS, web, Lite). Brand assets
 
 24 px default; 20 px in dense lists; 28–32 px for the tab bar on large text settings. Touch targets stay at least 44 × 44 regardless of icon size. Icons scale with the user's text size up to 200%.
 
-## Set (255 icons + 9 selected versions)
+## Set (400 icons + 9 selected versions)
 
 | Group | Icons |
 | --- | --- |
@@ -29,7 +29,8 @@ Interface icons for every YuhShi surface (Android, iOS, web, Lite). Brand assets
 | Social | passport, stamp, exchange, fusion, friends, mission, sky, sunrise, time-capsule, hue, map |
 | Exchange modes | video, audio, text, photo, drawing, sign-language, audio-postcard |
 | Language | translate, captions, pronounce, save-phrase |
-| Safety | safety, block, report, leave, hide, show, camera-off, mic-off, lock, mutual-yes |
+| Show, hide and copy (owner, 2026-12-26) | `show` and `hide`: the approved YuhViews eye with the curl and the dot, and the same eye crossed out; `copy`: two cards with the dot and its curl on the front one, the one behind ending in the curl. Copy is an icon beside the eye, never a word button |
+| Safety | safety, block, report, leave, camera-off, mic-off, lock, mutual-yes |
 | Sync status (postcard language, E7) | saved-locally, on-its-way, delivered, pending, failed, offline, synced, weak-connection, download, storage |
 | Economy | wallet, learn, studio, events, market, services |
 | General | search, settings, notifications, add, close, back, forward, check, more, share, edit, delete, filter |
