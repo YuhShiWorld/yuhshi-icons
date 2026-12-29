@@ -297,6 +297,10 @@ ICONS = {
     'picture-in-picture': {'group': 'playback', 'els': [
         ('s', 'M5 5.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z'),
         ('s', 'M13 11.5h5v4h-5z')]},
+    # Showing your screen in a call (2026-12-29): a screen on its foot with an arrow going up out of it. Sharing a video keeps `share`.
+    'show-screen': {'group': 'playback', 'els': [
+        ('s', 'M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z'),
+        ('s', 'M12 13.75V7.5M9.25 10.25L12 7.5l2.75 2.75'), ('s', 'M8.5 20.5h7')]},
     # Full screen (owner, 2026-12-17: wide videos turn on their side in full screen): four corners out, and in to leave.
     'full-screen': {'group': 'playback', 'els': [
         ('s', 'M4 9V5.5A1.5 1.5 0 0 1 5.5 4H9'), ('s', 'M15 4h3.5A1.5 1.5 0 0 1 20 5.5V9'),
